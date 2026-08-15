@@ -1,0 +1,57 @@
+[
+  {
+    "seed": 11,
+    "within_color_cross_condition": 0.03333333333333333,
+    "within_shape_cross_condition": 0.04583333333333334,
+    "held_color": 0.3,
+    "held_shape": 0.2,
+    "held_color_lesion": 0.3,
+    "mean_rate": 0.09511904761904762,
+    "factor_selectivity": 0.255614224690034,
+    "marginal_variance": 0.4419410771197656
+  },
+  {
+    "seed": 23,
+    "within_color_cross_condition": 0.029166666666666667,
+    "within_shape_cross_condition": 0.016666666666666666,
+    "held_color": 0.275,
+    "held_shape": 0.2375,
+    "held_color_lesion": 0.275,
+    "mean_rate": 0.08547619047619048,
+    "factor_selectivity": 0.22536510625016487,
+    "marginal_variance": 0.35836746403714764
+  },
+  {
+    "seed": 37,
+    "within_color_cross_condition": 0.09583333333333333,
+    "within_shape_cross_condition": 0.06666666666666667,
+    "held_color": 0.25,
+    "held_shape": 0.2375,
+    "held_color_lesion": 0.2625,
+    "mean_rate": 0.09,
+    "factor_selectivity": 0.3775850568000112,
+    "marginal_variance": 0.6394032214321804
+  },
+  {
+    "seed": 53,
+    "within_color_cross_condition": 0.0,
+    "within_shape_cross_condition": 0.0,
+    "held_color": 0.175,
+    "held_shape": 0.2625,
+    "held_color_lesion": 0.175,
+    "mean_rate": 0.09261904761904764,
+    "factor_selectivity": 0.3384928336408963,
+    "marginal_variance": 0.35402002784460695
+  },
+  {
+    "seed": 71,
+    "within_color_cross_condition": 0.0,
+    "within_shape_cross_condition": 0.0125,
+    "held_color": 0.2625,
+    "held_shape": 0.275,
+    "held_color_lesion": 0.2625,
+    "mean_rate": 0.08297321428571429,
+    "factor_selectivity": 0.2692115739793023,
+    "marginal_variance": 0.4946449170583449
+  }
+]
