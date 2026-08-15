@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "checks": {
+    "recurrent_excitation": {
+      "target_peak_mv": -63.24937465437379,
+      "control_peak_mv": -65.0,
+      "recurrent_effect_mv": 1.7506253456262115,
+      "passed": true
+    },
+    "inhibitory_suppression": {
+      "control_spikes": 7,
+      "inhibited_spikes": 0,
+      "suppression_fraction": 1.0,
+      "passed": true
+    },
+    "bidirectional_stdp": {
+      "causal_delta": 0.006065306597126341,
+      "anticausal_delta": -0.006368571926982647,
+      "passed": true
+    },
+    "ordinary_run": {
+      "quarter_rate_means_hz": [
+        7.773919753086418,
+        9.587191358024691,
+        8.294753086419751,
+        4.012345679012345
+      ],
+      "final_rate_std_hz": 1.7045310211708735,
+      "final_input_boundary_fraction": 0.014482651796778191,
+      "final_recurrent_boundary_fraction": 0.05555555555555555,
+      "mean_final_threshold_mv": -50.10610352171284,
+      "pathological": false,
+      "passed": true
+    }
+  },
+  "python": "3.13.7 (main, Sep 18 2025, 22:52:34) [Clang 20.1.4 ]",
+  "brian2": "2.10.1",
+  "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+  "command": "uv run python -m compositional_snn.run"
+}
