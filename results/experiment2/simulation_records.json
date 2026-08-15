@@ -1,0 +1,3642 @@
+[
+  {
+    "condition": "A_baseline",
+    "seed": 11,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.316840277777778,
+      "max_neuron_rate_hz": 12.037037037037036,
+      "mean_inhibitory_rate_hz": 1.2471064814814814,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022785250463821894,
+          "upper_fraction": 0.0,
+          "mean": 0.7845369850950403,
+          "variance": 0.20686103392162042,
+          "effective_inputs_mean": 201.792011770979,
+          "effective_inputs_min": 172.65288035670687,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.022727272727272728,
+          "upper_fraction": 0.0,
+          "mean": 0.11621740970065349,
+          "variance": 0.004468536907346327,
+          "effective_inputs_mean": 9.66751619663119,
+          "effective_inputs_min": 3.405189268251588,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016697588126159554,
+          "upper_fraction": 0.0,
+          "mean": 0.805156363064359,
+          "variance": 0.2113736554338826,
+          "effective_inputs_mean": 203.34079973519715,
+          "effective_inputs_min": 174.08369967992599,
+          "strong_inputs_mean": 0.078125
+        },
+        "recurrent": {
+          "lower_fraction": 0.033783783783783786,
+          "upper_fraction": 0.0,
+          "mean": 0.11688387202798486,
+          "variance": 0.004611705401595183,
+          "effective_inputs_mean": 9.621998601050421,
+          "effective_inputs_min": 3.4717663213754753,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013566790352504639,
+          "upper_fraction": 0.0,
+          "mean": 0.8246987420900399,
+          "variance": 0.21687372496921478,
+          "effective_inputs_mean": 204.4780890745881,
+          "effective_inputs_min": 174.37943731954584,
+          "strong_inputs_mean": 0.7734375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03624078624078624,
+          "upper_fraction": 0.0,
+          "mean": 0.11742625786631344,
+          "variance": 0.004762065305226117,
+          "effective_inputs_mean": 9.585998553296285,
+          "effective_inputs_min": 3.319850742218642,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012755102040816327,
+          "upper_fraction": 0.0,
+          "mean": 0.8448475435215141,
+          "variance": 0.2237623526348615,
+          "effective_inputs_mean": 205.35830689055643,
+          "effective_inputs_min": 174.72472992693628,
+          "strong_inputs_mean": 2.5625
+        },
+        "recurrent": {
+          "lower_fraction": 0.041154791154791155,
+          "upper_fraction": 0.0,
+          "mean": 0.11835327637332829,
+          "variance": 0.004981412553230833,
+          "effective_inputs_mean": 9.54608651379927,
+          "effective_inputs_min": 3.3926381999927275,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.011276669758812616,
+          "upper_fraction": 0.0,
+          "mean": 0.8664820083861443,
+          "variance": 0.23269039050154872,
+          "effective_inputs_mean": 205.96732845679196,
+          "effective_inputs_min": 175.24106628395225,
+          "strong_inputs_mean": 5.171875
+        },
+        "recurrent": {
+          "lower_fraction": 0.048525798525798525,
+          "upper_fraction": 0.0,
+          "mean": 0.1190725240102924,
+          "variance": 0.005281324934818981,
+          "effective_inputs_mean": 9.473697197379108,
+          "effective_inputs_min": 3.483543253716554,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.405092592592593,
+      4.869791666666666,
+      5.332754629629629,
+      5.659722222222222
+    ],
+    "quarter_rate_std": [
+      2.1598289045145234,
+      1.756723223123188,
+      1.8193559985511802,
+      1.9287769918153777
+    ]
+  },
+  {
+    "condition": "A_baseline",
+    "seed": 23,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.779079861111111,
+      "max_neuron_rate_hz": 12.407407407407407,
+      "mean_inhibitory_rate_hz": 1.7332175925925926,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.021003298038534977,
+          "upper_fraction": 0.0,
+          "mean": 0.789457199735207,
+          "variance": 0.20705739824249442,
+          "effective_inputs_mean": 202.8174793753396,
+          "effective_inputs_min": 171.01988325504388,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.02805486284289277,
+          "upper_fraction": 0.0,
+          "mean": 0.11410455504858535,
+          "variance": 0.004207128230956954,
+          "effective_inputs_mean": 9.572868384820616,
+          "effective_inputs_min": 4.234348371773737,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016374472024532776,
+          "upper_fraction": 0.0,
+          "mean": 0.810740388362607,
+          "variance": 0.21166174814836344,
+          "effective_inputs_mean": 204.3975673621932,
+          "effective_inputs_min": 172.01905208551585,
+          "strong_inputs_mean": 0.125
+        },
+        "recurrent": {
+          "lower_fraction": 0.03678304239401496,
+          "upper_fraction": 0.0,
+          "mean": 0.1155581238344352,
+          "variance": 0.0044406766666546535,
+          "effective_inputs_mean": 9.519959567010778,
+          "effective_inputs_min": 4.28264554713146,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.012960712839206157,
+          "upper_fraction": 0.0,
+          "mean": 0.8294135017511511,
+          "variance": 0.21664885544956683,
+          "effective_inputs_mean": 205.51720380543657,
+          "effective_inputs_min": 172.6441910296745,
+          "strong_inputs_mean": 0.8359375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03865336658354115,
+          "upper_fraction": 0.0,
+          "mean": 0.11648156619664188,
+          "variance": 0.004610360211723348,
+          "effective_inputs_mean": 9.486877041444792,
+          "effective_inputs_min": 4.40415268896614,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.011080252271017763,
+          "upper_fraction": 0.0,
+          "mean": 0.851556070366281,
+          "variance": 0.22376667488430022,
+          "effective_inputs_mean": 206.5474271236875,
+          "effective_inputs_min": 173.13153910643308,
+          "strong_inputs_mean": 2.515625
+        },
+        "recurrent": {
+          "lower_fraction": 0.04177057356608479,
+          "upper_fraction": 0.0,
+          "mean": 0.1173427097243858,
+          "variance": 0.004912480330099357,
+          "effective_inputs_mean": 9.39129804898252,
+          "effective_inputs_min": 4.410414969624547,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.009662674304229589,
+          "upper_fraction": 0.0,
+          "mean": 0.8749387034419654,
+          "variance": 0.23363244335143957,
+          "effective_inputs_mean": 207.1311746354793,
+          "effective_inputs_min": 173.76183393151396,
+          "strong_inputs_mean": 5.375
+        },
+        "recurrent": {
+          "lower_fraction": 0.057356608478802994,
+          "upper_fraction": 0.0,
+          "mean": 0.11926885374760035,
+          "variance": 0.00547796210543936,
+          "effective_inputs_mean": 9.226338088765543,
+          "effective_inputs_min": 4.303703906578827,
+          "strong_inputs_mean": 0.015625
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.833333333333332,
+      4.892939814814815,
+      5.613425925925926,
+      6.77662037037037
+    ],
+    "quarter_rate_std": [
+      2.1517819281684467,
+      1.4263109326837693,
+      1.7306627471112568,
+      2.2761160449891835
+    ]
+  },
+  {
+    "condition": "A_baseline",
+    "seed": 37,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.511791087962962,
+      "max_neuron_rate_hz": 11.481481481481481,
+      "mean_inhibitory_rate_hz": 1.4351851851851851,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.0213221466801678,
+          "upper_fraction": 0.0,
+          "mean": 0.782314124366691,
+          "variance": 0.20564456821600202,
+          "effective_inputs_mean": 202.2225837833559,
+          "effective_inputs_min": 172.87140260251252,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03219814241486068,
+          "upper_fraction": 0.0,
+          "mean": 0.11359163194822894,
+          "variance": 0.0042879683438848655,
+          "effective_inputs_mean": 9.54232398576595,
+          "effective_inputs_min": 3.864455579980691,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.015130912773036308,
+          "upper_fraction": 0.0,
+          "mean": 0.8035185206457934,
+          "variance": 0.21022197379655044,
+          "effective_inputs_mean": 203.8279932690438,
+          "effective_inputs_min": 173.6984052771856,
+          "strong_inputs_mean": 0.09375
+        },
+        "recurrent": {
+          "lower_fraction": 0.039628482972136225,
+          "upper_fraction": 0.0,
+          "mean": 0.11473194796949472,
+          "variance": 0.004456320134307388,
+          "effective_inputs_mean": 9.527580584372323,
+          "effective_inputs_min": 3.7123583490861414,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.012816432807753507,
+          "upper_fraction": 0.0,
+          "mean": 0.8234379560060017,
+          "variance": 0.21557843046311337,
+          "effective_inputs_mean": 205.03624218870686,
+          "effective_inputs_min": 173.73533286331784,
+          "strong_inputs_mean": 0.78125
+        },
+        "recurrent": {
+          "lower_fraction": 0.03529411764705882,
+          "upper_fraction": 0.0,
+          "mean": 0.11528548741578046,
+          "variance": 0.004637278753849704,
+          "effective_inputs_mean": 9.48393875279848,
+          "effective_inputs_min": 3.7605703717209353,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.011427744828583828,
+          "upper_fraction": 0.0,
+          "mean": 0.8442467383388339,
+          "variance": 0.2228494908768839,
+          "effective_inputs_mean": 205.88882466689847,
+          "effective_inputs_min": 173.9286091520963,
+          "strong_inputs_mean": 2.84375
+        },
+        "recurrent": {
+          "lower_fraction": 0.04458204334365325,
+          "upper_fraction": 0.0,
+          "mean": 0.11626494788870288,
+          "variance": 0.005004396981241351,
+          "effective_inputs_mean": 9.368675527829012,
+          "effective_inputs_min": 3.690807695274492,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.009634022855489657,
+          "upper_fraction": 0.0,
+          "mean": 0.8649029118295889,
+          "variance": 0.23132945573834773,
+          "effective_inputs_mean": 206.47653237705822,
+          "effective_inputs_min": 174.58328508844872,
+          "strong_inputs_mean": 5.03125
+        },
+        "recurrent": {
+          "lower_fraction": 0.043343653250773995,
+          "upper_fraction": 0.0,
+          "mean": 0.11690269024487512,
+          "variance": 0.005364592263631281,
+          "effective_inputs_mean": 9.265367681015139,
+          "effective_inputs_min": 3.44889599417064,
+          "strong_inputs_mean": 0.015625
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.778356481481481,
+      4.965277777777777,
+      5.7798032407407405,
+      5.523726851851851
+    ],
+    "quarter_rate_std": [
+      2.057629419584424,
+      1.5632714145125592,
+      1.7876085045880064,
+      1.986444191912996
+    ]
+  },
+  {
+    "condition": "A_baseline",
+    "seed": 53,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.720124421296296,
+      "max_neuron_rate_hz": 12.037037037037036,
+      "mean_inhibitory_rate_hz": 2.0818865740740744,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022152083698638143,
+          "upper_fraction": 0.0,
+          "mean": 0.7875937987605004,
+          "variance": 0.20510975380380703,
+          "effective_inputs_mean": 201.0017530348078,
+          "effective_inputs_min": 178.60996840818405,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03020961775585697,
+          "upper_fraction": 0.0,
+          "mean": 0.11075539542123955,
+          "variance": 0.0040945129540153205,
+          "effective_inputs_mean": 9.618730067944746,
+          "effective_inputs_min": 2.8719143142248287,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.015167455725056988,
+          "upper_fraction": 0.0,
+          "mean": 0.8092664447288411,
+          "variance": 0.20985154387413302,
+          "effective_inputs_mean": 202.57565463489482,
+          "effective_inputs_min": 179.26913417843488,
+          "strong_inputs_mean": 0.109375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03514180024660912,
+          "upper_fraction": 0.0,
+          "mean": 0.11191286174355099,
+          "variance": 0.004267325183221916,
+          "effective_inputs_mean": 9.571796287233129,
+          "effective_inputs_min": 2.872615209031166,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.012887953708574434,
+          "upper_fraction": 0.0,
+          "mean": 0.8279634490439207,
+          "variance": 0.21476800923191988,
+          "effective_inputs_mean": 203.69930374335377,
+          "effective_inputs_min": 180.75281466877783,
+          "strong_inputs_mean": 0.8125
+        },
+        "recurrent": {
+          "lower_fraction": 0.03945745992601726,
+          "upper_fraction": 0.0,
+          "mean": 0.11281384887926371,
+          "variance": 0.004403855736345682,
+          "effective_inputs_mean": 9.545041052049548,
+          "effective_inputs_min": 2.8698150644023794,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.011572856391372961,
+          "upper_fraction": 0.0,
+          "mean": 0.8500826554819207,
+          "variance": 0.22243885766482902,
+          "effective_inputs_mean": 204.58509725972053,
+          "effective_inputs_min": 181.59752713209096,
+          "strong_inputs_mean": 2.65625
+        },
+        "recurrent": {
+          "lower_fraction": 0.04315659679408138,
+          "upper_fraction": 0.0,
+          "mean": 0.11464290632047805,
+          "variance": 0.004694902957238108,
+          "effective_inputs_mean": 9.490456770589484,
+          "effective_inputs_min": 2.9375173787241993,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.010462329767958384,
+          "upper_fraction": 0.0,
+          "mean": 0.8721726278795254,
+          "variance": 0.23185467806740584,
+          "effective_inputs_mean": 205.10512442124383,
+          "effective_inputs_min": 181.78034846195672,
+          "strong_inputs_mean": 5.265625
+        },
+        "recurrent": {
+          "lower_fraction": 0.04870530209617756,
+          "upper_fraction": 0.0,
+          "mean": 0.11553273683019474,
+          "variance": 0.005125613177749777,
+          "effective_inputs_mean": 9.353798217430384,
+          "effective_inputs_min": 2.9882442898233186,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      6.223958333333333,
+      4.4921875,
+      6.051793981481481,
+      6.11255787037037
+    ],
+    "quarter_rate_std": [
+      2.06320450502116,
+      1.4406344602192886,
+      1.8314755121269584,
+      1.878069060840269
+    ]
+  },
+  {
+    "condition": "A_baseline",
+    "seed": 71,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.544343171296296,
+      "max_neuron_rate_hz": 13.888888888888888,
+      "mean_inhibitory_rate_hz": 1.3136574074074074,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.02314357155317788,
+          "upper_fraction": 0.0,
+          "mean": 0.7861071628780121,
+          "variance": 0.20635501663710315,
+          "effective_inputs_mean": 201.53506918013483,
+          "effective_inputs_min": 177.7798539688333,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.025909932140653916,
+          "upper_fraction": 0.0,
+          "mean": 0.11191116149534268,
+          "variance": 0.004258272475472156,
+          "effective_inputs_mean": 9.550514803876082,
+          "effective_inputs_min": 3.891051931464835,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016340059312670813,
+          "upper_fraction": 0.0,
+          "mean": 0.8083666425304784,
+          "variance": 0.2109300215234381,
+          "effective_inputs_mean": 203.24623087679134,
+          "effective_inputs_min": 178.91678063704774,
+          "strong_inputs_mean": 0.09375
+        },
+        "recurrent": {
+          "lower_fraction": 0.02961135101789019,
+          "upper_fraction": 0.0,
+          "mean": 0.11281394800431752,
+          "variance": 0.00440919850006743,
+          "effective_inputs_mean": 9.516087008258086,
+          "effective_inputs_min": 3.716280198477289,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013577949642379485,
+          "upper_fraction": 0.0,
+          "mean": 0.8278294097263402,
+          "variance": 0.216458590764205,
+          "effective_inputs_mean": 204.33892761200218,
+          "effective_inputs_min": 179.29136544806602,
+          "strong_inputs_mean": 0.9375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03763109191856878,
+          "upper_fraction": 0.0,
+          "mean": 0.1140678882151225,
+          "variance": 0.004608288948162691,
+          "effective_inputs_mean": 9.48138091956276,
+          "effective_inputs_min": 3.6291434851847613,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012066058033377914,
+          "upper_fraction": 0.0,
+          "mean": 0.8481862049955377,
+          "variance": 0.22364250369442124,
+          "effective_inputs_mean": 205.15704931557315,
+          "effective_inputs_min": 179.67553290136183,
+          "strong_inputs_mean": 2.8125
+        },
+        "recurrent": {
+          "lower_fraction": 0.041949413942011106,
+          "upper_fraction": 0.0,
+          "mean": 0.11468004754866946,
+          "variance": 0.004877724787536252,
+          "effective_inputs_mean": 9.398504071312145,
+          "effective_inputs_min": 3.518032044409591,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.010612316101645636,
+          "upper_fraction": 0.0,
+          "mean": 0.8717712902747238,
+          "variance": 0.2332921286790793,
+          "effective_inputs_mean": 205.8240997147805,
+          "effective_inputs_min": 180.04825553873167,
+          "strong_inputs_mean": 5.4375
+        },
+        "recurrent": {
+          "lower_fraction": 0.054904380012338064,
+          "upper_fraction": 0.0,
+          "mean": 0.1160257835963102,
+          "variance": 0.005240122908736038,
+          "effective_inputs_mean": 9.316680553493185,
+          "effective_inputs_min": 3.5106696578498147,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.769675925925926,
+      4.761284722222221,
+      5.403645833333332,
+      6.242766203703702
+    ],
+    "quarter_rate_std": [
+      2.0139470910065636,
+      1.5519883632511997,
+      1.8230446888834373,
+      1.8166728524368365
+    ]
+  },
+  {
+    "condition": "B_competition",
+    "seed": 11,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.654947916666666,
+      "max_neuron_rate_hz": 11.666666666666666,
+      "mean_inhibitory_rate_hz": 0.8781828703703703,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022785250463821894,
+          "upper_fraction": 0.0,
+          "mean": 0.7845369850950403,
+          "variance": 0.20686103392162042,
+          "effective_inputs_mean": 201.792011770979,
+          "effective_inputs_min": 172.65288035670687,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.022727272727272728,
+          "upper_fraction": 0.0,
+          "mean": 0.11621740970065349,
+          "variance": 0.004468536907346327,
+          "effective_inputs_mean": 9.66751619663119,
+          "effective_inputs_min": 3.405189268251588,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.01687152133580705,
+          "upper_fraction": 0.0,
+          "mean": 0.7870320120942724,
+          "variance": 0.20187364450585946,
+          "effective_inputs_mean": 203.33929475956052,
+          "effective_inputs_min": 174.18812534436375,
+          "strong_inputs_mean": 0.0078125
+        },
+        "recurrent": {
+          "lower_fraction": 0.032555282555282554,
+          "upper_fraction": 0.0,
+          "mean": 0.11687281643383729,
+          "variance": 0.004631934740370945,
+          "effective_inputs_mean": 9.610088355670332,
+          "effective_inputs_min": 3.441539535543612,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.01516117810760668,
+          "upper_fraction": 0.0,
+          "mean": 0.7865758968912818,
+          "variance": 0.19700897404105427,
+          "effective_inputs_mean": 204.4957426369063,
+          "effective_inputs_min": 174.51582045435111,
+          "strong_inputs_mean": 0.109375
+        },
+        "recurrent": {
+          "lower_fraction": 0.038083538083538086,
+          "upper_fraction": 0.0,
+          "mean": 0.1170539157518673,
+          "variance": 0.004735465682534082,
+          "effective_inputs_mean": 9.583617665075694,
+          "effective_inputs_min": 3.429939527196092,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.013566790352504639,
+          "upper_fraction": 0.0,
+          "mean": 0.7875453588862803,
+          "variance": 0.19388886943458347,
+          "effective_inputs_mean": 205.4042363776528,
+          "effective_inputs_min": 174.81654846906326,
+          "strong_inputs_mean": 0.515625
+        },
+        "recurrent": {
+          "lower_fraction": 0.04054054054054054,
+          "upper_fraction": 0.0,
+          "mean": 0.11787051795981793,
+          "variance": 0.0048958911082653345,
+          "effective_inputs_mean": 9.56823536605011,
+          "effective_inputs_min": 3.450850155305167,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.012929035250463822,
+          "upper_fraction": 0.0,
+          "mean": 0.7874665939747959,
+          "variance": 0.1916316273912425,
+          "effective_inputs_mean": 205.96792183940275,
+          "effective_inputs_min": 175.25739465276968,
+          "strong_inputs_mean": 1.265625
+        },
+        "recurrent": {
+          "lower_fraction": 0.05343980343980344,
+          "upper_fraction": 0.0,
+          "mean": 0.11777539798677251,
+          "variance": 0.005105345974495567,
+          "effective_inputs_mean": 9.471815122629533,
+          "effective_inputs_min": 3.442775958604667,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.203993055555555,
+      4.309895833333332,
+      4.526909722222221,
+      4.578993055555555
+    ],
+    "quarter_rate_std": [
+      2.044630187806598,
+      1.5033318555191715,
+      1.5275688328201638,
+      1.5336787769937865
+    ]
+  },
+  {
+    "condition": "B_competition",
+    "seed": 23,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.0213396990740735,
+      "max_neuron_rate_hz": 10.185185185185185,
+      "mean_inhibitory_rate_hz": 1.3035300925925926,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.021003298038534977,
+          "upper_fraction": 0.0,
+          "mean": 0.789457199735207,
+          "variance": 0.20705739824249442,
+          "effective_inputs_mean": 202.8174793753396,
+          "effective_inputs_min": 171.01988325504388,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.02805486284289277,
+          "upper_fraction": 0.0,
+          "mean": 0.11410455504858535,
+          "variance": 0.004207128230956954,
+          "effective_inputs_mean": 9.572868384820616,
+          "effective_inputs_min": 4.234348371773737,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016837354625933,
+          "upper_fraction": 0.0,
+          "mean": 0.7923434732649796,
+          "variance": 0.20203748292450693,
+          "effective_inputs_mean": 204.41735831665852,
+          "effective_inputs_min": 171.9472694829775,
+          "strong_inputs_mean": 0.0234375
+        },
+        "recurrent": {
+          "lower_fraction": 0.032418952618453865,
+          "upper_fraction": 0.0,
+          "mean": 0.11567187288004173,
+          "variance": 0.004429116333808556,
+          "effective_inputs_mean": 9.533940577073267,
+          "effective_inputs_min": 4.079300300952105,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.01391540820459411,
+          "upper_fraction": 0.0,
+          "mean": 0.7911533615417832,
+          "variance": 0.19699638869135397,
+          "effective_inputs_mean": 205.51795683985347,
+          "effective_inputs_min": 172.39776156639513,
+          "strong_inputs_mean": 0.1953125
+        },
+        "recurrent": {
+          "lower_fraction": 0.0399002493765586,
+          "upper_fraction": 0.0,
+          "mean": 0.11654943503444105,
+          "variance": 0.004568160156626881,
+          "effective_inputs_mean": 9.516888909122194,
+          "effective_inputs_min": 4.32168657909627,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.011861366660880635,
+          "upper_fraction": 0.0,
+          "mean": 0.7920852942463068,
+          "variance": 0.19368858079299128,
+          "effective_inputs_mean": 206.46333961308522,
+          "effective_inputs_min": 173.0633525390533,
+          "strong_inputs_mean": 0.5390625
+        },
+        "recurrent": {
+          "lower_fraction": 0.046134663341645885,
+          "upper_fraction": 0.0,
+          "mean": 0.11733576894345142,
+          "variance": 0.004840185146933561,
+          "effective_inputs_mean": 9.422714580265977,
+          "effective_inputs_min": 4.264519374666751,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.011485274547242956,
+          "upper_fraction": 0.0,
+          "mean": 0.7917004827652687,
+          "variance": 0.19088652302597225,
+          "effective_inputs_mean": 207.1264169256733,
+          "effective_inputs_min": 173.52673688602584,
+          "strong_inputs_mean": 1.1328125
+        },
+        "recurrent": {
+          "lower_fraction": 0.059850374064837904,
+          "upper_fraction": 0.0,
+          "mean": 0.1186404279700073,
+          "variance": 0.005212150690487141,
+          "effective_inputs_mean": 9.320614024277797,
+          "effective_inputs_min": 4.101090747113369,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.328125
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.622106481481481,
+      4.366319444444444,
+      4.551504629629629,
+      5.5454282407407405
+    ],
+    "quarter_rate_std": [
+      2.047366274722953,
+      1.2328664098401636,
+      1.328068263130888,
+      1.7836558569293264
+    ]
+  },
+  {
+    "condition": "B_competition",
+    "seed": 37,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.778284143518518,
+      "max_neuron_rate_hz": 10.555555555555555,
+      "mean_inhibitory_rate_hz": 1.0908564814814814,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.0213221466801678,
+          "upper_fraction": 0.0,
+          "mean": 0.782314124366691,
+          "variance": 0.20564456821600202,
+          "effective_inputs_mean": 202.2225837833559,
+          "effective_inputs_min": 172.87140260251252,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03219814241486068,
+          "upper_fraction": 0.0,
+          "mean": 0.11359163194822894,
+          "variance": 0.0042879683438848655,
+          "effective_inputs_mean": 9.54232398576595,
+          "effective_inputs_min": 3.864455579980691,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.01582525676262115,
+          "upper_fraction": 0.0,
+          "mean": 0.7850264286952863,
+          "variance": 0.2006659285182392,
+          "effective_inputs_mean": 203.80654872586092,
+          "effective_inputs_min": 173.5395746083283,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.04272445820433437,
+          "upper_fraction": 0.0,
+          "mean": 0.11485345888141638,
+          "variance": 0.004448506637280106,
+          "effective_inputs_mean": 9.535906659183887,
+          "effective_inputs_min": 3.812879221139079,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013973672790394909,
+          "upper_fraction": 0.0,
+          "mean": 0.784901215197992,
+          "variance": 0.19609605019151613,
+          "effective_inputs_mean": 204.93736516228185,
+          "effective_inputs_min": 173.76684386715576,
+          "strong_inputs_mean": 0.15625
+        },
+        "recurrent": {
+          "lower_fraction": 0.043343653250773995,
+          "upper_fraction": 0.0,
+          "mean": 0.1151749098149421,
+          "variance": 0.0046075002165186325,
+          "effective_inputs_mean": 9.476532844352342,
+          "effective_inputs_min": 3.8279677126925153,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012295674815564877,
+          "upper_fraction": 0.0,
+          "mean": 0.7843627803990719,
+          "variance": 0.1927416063126896,
+          "effective_inputs_mean": 205.72514064780688,
+          "effective_inputs_min": 174.07187759007226,
+          "strong_inputs_mean": 0.671875
+        },
+        "recurrent": {
+          "lower_fraction": 0.04829721362229102,
+          "upper_fraction": 0.0,
+          "mean": 0.11600219289611177,
+          "variance": 0.004849465880989926,
+          "effective_inputs_mean": 9.419868813554842,
+          "effective_inputs_min": 3.6346032508758115,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.010993779835093302,
+          "upper_fraction": 0.0,
+          "mean": 0.784615354463398,
+          "variance": 0.19071903590290654,
+          "effective_inputs_mean": 206.28160933623772,
+          "effective_inputs_min": 174.17768985621814,
+          "strong_inputs_mean": 1.3828125
+        },
+        "recurrent": {
+          "lower_fraction": 0.03900928792569659,
+          "upper_fraction": 0.0,
+          "mean": 0.11657764228828887,
+          "variance": 0.005048147601351125,
+          "effective_inputs_mean": 9.37638990615178,
+          "effective_inputs_min": 3.607530800144265,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.0859375
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.551215277777777,
+      4.389467592592592,
+      4.84375,
+      4.328703703703704
+    ],
+    "quarter_rate_std": [
+      1.9729590275878137,
+      1.328421253168662,
+      1.4217632353683682,
+      1.5108489696371035
+    ]
+  },
+  {
+    "condition": "B_competition",
+    "seed": 53,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.984809027777777,
+      "max_neuron_rate_hz": 12.037037037037036,
+      "mean_inhibitory_rate_hz": 1.7144097222222223,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022152083698638143,
+          "upper_fraction": 0.0,
+          "mean": 0.7875937987605004,
+          "variance": 0.20510975380380703,
+          "effective_inputs_mean": 201.0017530348078,
+          "effective_inputs_min": 178.60996840818405,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03020961775585697,
+          "upper_fraction": 0.0,
+          "mean": 0.11075539542123955,
+          "variance": 0.0040945129540153205,
+          "effective_inputs_mean": 9.618730067944746,
+          "effective_inputs_min": 2.8719143142248287,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.01610263603951137,
+          "upper_fraction": 0.0,
+          "mean": 0.7899359915921289,
+          "variance": 0.19984723746464902,
+          "effective_inputs_mean": 202.581466920724,
+          "effective_inputs_min": 179.33544387010878,
+          "strong_inputs_mean": 0.015625
+        },
+        "recurrent": {
+          "lower_fraction": 0.036991368680641186,
+          "upper_fraction": 0.0,
+          "mean": 0.11180575483932013,
+          "variance": 0.004256050288519837,
+          "effective_inputs_mean": 9.579833254733852,
+          "effective_inputs_min": 3.0619938126976356,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013297095096148227,
+          "upper_fraction": 0.0,
+          "mean": 0.7907365335578312,
+          "variance": 0.19569868541303498,
+          "effective_inputs_mean": 203.70217307843103,
+          "effective_inputs_min": 180.7472154301931,
+          "strong_inputs_mean": 0.2109375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03329223181257707,
+          "upper_fraction": 0.0,
+          "mean": 0.11250370857535034,
+          "variance": 0.004372324775805131,
+          "effective_inputs_mean": 9.552761924629298,
+          "effective_inputs_min": 2.81723242611967,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012858729323747735,
+          "upper_fraction": 0.0,
+          "mean": 0.7908900965652679,
+          "variance": 0.1923455193602954,
+          "effective_inputs_mean": 204.55920942091385,
+          "effective_inputs_min": 181.58682315218354,
+          "strong_inputs_mean": 0.6953125
+        },
+        "recurrent": {
+          "lower_fraction": 0.0376078914919852,
+          "upper_fraction": 0.0,
+          "mean": 0.11400818452960683,
+          "variance": 0.004579664231196249,
+          "effective_inputs_mean": 9.518168512391298,
+          "effective_inputs_min": 3.203685064152963,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.011339061312759366,
+          "upper_fraction": 0.0,
+          "mean": 0.7901783389806333,
+          "variance": 0.1903083297256321,
+          "effective_inputs_mean": 204.9846356239775,
+          "effective_inputs_min": 181.52744343564078,
+          "strong_inputs_mean": 1.390625
+        },
+        "recurrent": {
+          "lower_fraction": 0.04500616522811344,
+          "upper_fraction": 0.0,
+          "mean": 0.11521010126502537,
+          "variance": 0.0048609888450376745,
+          "effective_inputs_mean": 9.466211954276094,
+          "effective_inputs_min": 3.5181918666689294,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 11.2890625
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      6.0011574074074066,
+      4.00462962962963,
+      5.102719907407407,
+      4.830729166666666
+    ],
+    "quarter_rate_std": [
+      1.9877019092124528,
+      1.2880025688188477,
+      1.5044174696843124,
+      1.4825710952042659
+    ]
+  },
+  {
+    "condition": "B_competition",
+    "seed": 71,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": false
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.768880208333333,
+      "max_neuron_rate_hz": 13.518518518518517,
+      "mean_inhibitory_rate_hz": 1.0966435185185184,
+      "inhibitory_weight_changed_fraction": 0.0,
+      "inhibitory_weight_delta_mean_mv": 0.0
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.02314357155317788,
+          "upper_fraction": 0.0,
+          "mean": 0.7861071628780121,
+          "variance": 0.20635501663710315,
+          "effective_inputs_mean": 201.53506918013483,
+          "effective_inputs_min": 177.7798539688333,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.025909932140653916,
+          "upper_fraction": 0.0,
+          "mean": 0.11191116149534268,
+          "variance": 0.004258272475472156,
+          "effective_inputs_mean": 9.550514803876082,
+          "effective_inputs_min": 3.891051931464835,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016659882537651917,
+          "upper_fraction": 0.0,
+          "mean": 0.7891440557985282,
+          "variance": 0.20087664017278492,
+          "effective_inputs_mean": 203.26269598263093,
+          "effective_inputs_min": 178.79977308388385,
+          "strong_inputs_mean": 0.015625
+        },
+        "recurrent": {
+          "lower_fraction": 0.0283775447254781,
+          "upper_fraction": 0.0,
+          "mean": 0.1126606098561756,
+          "variance": 0.004392125650896865,
+          "effective_inputs_mean": 9.5250012163052,
+          "effective_inputs_min": 3.7678357138074983,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.014014072221899168,
+          "upper_fraction": 0.0,
+          "mean": 0.7888233721455014,
+          "variance": 0.19643587952686273,
+          "effective_inputs_mean": 204.3284006644045,
+          "effective_inputs_min": 179.6713773496407,
+          "strong_inputs_mean": 0.1484375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03701418877236274,
+          "upper_fraction": 0.0,
+          "mean": 0.11348605782112584,
+          "variance": 0.0045414650746786345,
+          "effective_inputs_mean": 9.498630424693907,
+          "effective_inputs_min": 3.7032422621566528,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012822003837878699,
+          "upper_fraction": 0.0,
+          "mean": 0.7887823386591838,
+          "variance": 0.19321124117107288,
+          "effective_inputs_mean": 205.13496648828897,
+          "effective_inputs_min": 180.40070572409215,
+          "strong_inputs_mean": 0.6796875
+        },
+        "recurrent": {
+          "lower_fraction": 0.04565083281924738,
+          "upper_fraction": 0.0,
+          "mean": 0.11416425439718908,
+          "variance": 0.00475942716233942,
+          "effective_inputs_mean": 9.447232737948571,
+          "effective_inputs_min": 3.6544615858954024,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.012153282549281852,
+          "upper_fraction": 0.0,
+          "mean": 0.7886368929792368,
+          "variance": 0.19088729806142346,
+          "effective_inputs_mean": 205.70827347951362,
+          "effective_inputs_min": 180.9717964175219,
+          "strong_inputs_mean": 1.3671875
+        },
+        "recurrent": {
+          "lower_fraction": 0.054287476866132015,
+          "upper_fraction": 0.0,
+          "mean": 0.1149833883282448,
+          "variance": 0.004968971122856544,
+          "effective_inputs_mean": 9.392108261704294,
+          "effective_inputs_min": 3.219078567178911,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 11.6171875
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.581597222222221,
+      4.207175925925926,
+      4.463252314814815,
+      4.82349537037037
+    ],
+    "quarter_rate_std": [
+      1.9092289451321847,
+      1.3745278954762563,
+      1.4872284084067506,
+      1.3704132592684737
+    ]
+  },
+  {
+    "condition": "C_inhibitory",
+    "seed": 11,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.312138310185185,
+      "max_neuron_rate_hz": 12.037037037037036,
+      "mean_inhibitory_rate_hz": 1.2398726851851851,
+      "inhibitory_weight_changed_fraction": 0.9657027572293208,
+      "inhibitory_weight_delta_mean_mv": 0.018729238133464745
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022785250463821894,
+          "upper_fraction": 0.0,
+          "mean": 0.7845369850950403,
+          "variance": 0.20686103392162042,
+          "effective_inputs_mean": 201.792011770979,
+          "effective_inputs_min": 172.65288035670687,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.022727272727272728,
+          "upper_fraction": 0.0,
+          "mean": 0.11621740970065349,
+          "variance": 0.004468536907346327,
+          "effective_inputs_mean": 9.66751619663119,
+          "effective_inputs_min": 3.405189268251588,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016697588126159554,
+          "upper_fraction": 0.0,
+          "mean": 0.8051622476297562,
+          "variance": 0.2113738329060632,
+          "effective_inputs_mean": 203.3414241840789,
+          "effective_inputs_min": 174.08369967992599,
+          "strong_inputs_mean": 0.078125
+        },
+        "recurrent": {
+          "lower_fraction": 0.033783783783783786,
+          "upper_fraction": 0.0,
+          "mean": 0.11689894402064333,
+          "variance": 0.004615703533946736,
+          "effective_inputs_mean": 9.620186461151109,
+          "effective_inputs_min": 3.4717663213754753,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2055530736305844,
+          "variance": 3.0239427927729598e-05,
+          "effective_inputs_mean": 11.617145857754178,
+          "effective_inputs_min": 5.9998531049753225,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013508812615955473,
+          "upper_fraction": 0.0,
+          "mean": 0.8247751906184041,
+          "variance": 0.2168563864882306,
+          "effective_inputs_mean": 204.491085210572,
+          "effective_inputs_min": 174.37943731954584,
+          "strong_inputs_mean": 0.765625
+        },
+        "recurrent": {
+          "lower_fraction": 0.03562653562653563,
+          "upper_fraction": 0.0,
+          "mean": 0.1174423908953381,
+          "variance": 0.0047703503334498585,
+          "effective_inputs_mean": 9.581868640300879,
+          "effective_inputs_min": 3.3924146943128273,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2093362791072604,
+          "variance": 8.141351025523484e-05,
+          "effective_inputs_mean": 11.617076215412661,
+          "effective_inputs_min": 5.999640670208124,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012871057513914657,
+          "upper_fraction": 0.0,
+          "mean": 0.8448111091539375,
+          "variance": 0.2237728420859692,
+          "effective_inputs_mean": 205.3503658670671,
+          "effective_inputs_min": 174.59597983679865,
+          "strong_inputs_mean": 2.4453125
+        },
+        "recurrent": {
+          "lower_fraction": 0.041154791154791155,
+          "upper_fraction": 0.0,
+          "mean": 0.11833744065841965,
+          "variance": 0.004984345618254182,
+          "effective_inputs_mean": 9.54165456330586,
+          "effective_inputs_min": 3.349955705522557,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2146415027755957,
+          "variance": 0.00020707431572111106,
+          "effective_inputs_mean": 11.616907060514645,
+          "effective_inputs_min": 5.999186520344469,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.011566558441558442,
+          "upper_fraction": 0.0,
+          "mean": 0.8662363671042917,
+          "variance": 0.23272729804038988,
+          "effective_inputs_mean": 205.93299871474517,
+          "effective_inputs_min": 175.12926831623116,
+          "strong_inputs_mean": 5.1328125
+        },
+        "recurrent": {
+          "lower_fraction": 0.05036855036855037,
+          "upper_fraction": 0.0,
+          "mean": 0.11891440968719211,
+          "variance": 0.005299932986916678,
+          "effective_inputs_mean": 9.450121197288457,
+          "effective_inputs_min": 3.3198621848577226,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2187292381334647,
+          "variance": 0.00038968848997047913,
+          "effective_inputs_mean": 11.616631674392925,
+          "effective_inputs_min": 5.998458925332868,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.405092592592593,
+      4.8813657407407405,
+      5.329861111111111,
+      5.632233796296296
+    ],
+    "quarter_rate_std": [
+      2.1598289045145234,
+      1.756932912267574,
+      1.8128026301204454,
+      1.9180203195026797
+    ]
+  },
+  {
+    "condition": "C_inhibitory",
+    "seed": 23,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.777994791666666,
+      "max_neuron_rate_hz": 12.407407407407407,
+      "mean_inhibitory_rate_hz": 1.7332175925925926,
+      "inhibitory_weight_changed_fraction": 0.976551724137931,
+      "inhibitory_weight_delta_mean_mv": 0.025474202119151766
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.021003298038534977,
+          "upper_fraction": 0.0,
+          "mean": 0.789457199735207,
+          "variance": 0.20705739824249442,
+          "effective_inputs_mean": 202.8174793753396,
+          "effective_inputs_min": 171.01988325504388,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.02805486284289277,
+          "upper_fraction": 0.0,
+          "mean": 0.11410455504858535,
+          "variance": 0.004207128230956954,
+          "effective_inputs_mean": 9.572868384820616,
+          "effective_inputs_min": 4.234348371773737,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016345541861945263,
+          "upper_fraction": 0.0,
+          "mean": 0.8107818529716749,
+          "variance": 0.21165515921949668,
+          "effective_inputs_mean": 204.40420987698212,
+          "effective_inputs_min": 172.01905208551585,
+          "strong_inputs_mean": 0.1328125
+        },
+        "recurrent": {
+          "lower_fraction": 0.03740648379052369,
+          "upper_fraction": 0.0,
+          "mean": 0.11550580681797544,
+          "variance": 0.0044312606629497925,
+          "effective_inputs_mean": 9.523205361805596,
+          "effective_inputs_min": 4.263665533667068,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2077431181066807,
+          "variance": 6.527823616701594e-05,
+          "effective_inputs_mean": 11.328034106952764,
+          "effective_inputs_min": 4.999942733395143,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.012816062026268588,
+          "upper_fraction": 0.0,
+          "mean": 0.8295661853029582,
+          "variance": 0.21668728439651608,
+          "effective_inputs_mean": 205.526421256455,
+          "effective_inputs_min": 172.6441910296745,
+          "strong_inputs_mean": 0.8515625
+        },
+        "recurrent": {
+          "lower_fraction": 0.03740648379052369,
+          "upper_fraction": 0.0,
+          "mean": 0.11649908665739385,
+          "variance": 0.004596483501362857,
+          "effective_inputs_mean": 9.492796988093879,
+          "effective_inputs_min": 4.416474668134422,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.212246616384162,
+          "variance": 0.0001477168433995751,
+          "effective_inputs_mean": 11.327923337507475,
+          "effective_inputs_min": 4.99985715489568,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.011195972921367817,
+          "upper_fraction": 0.0,
+          "mean": 0.8515794235484412,
+          "variance": 0.223770661538423,
+          "effective_inputs_mean": 206.54890572969776,
+          "effective_inputs_min": 173.2377256927199,
+          "strong_inputs_mean": 2.515625
+        },
+        "recurrent": {
+          "lower_fraction": 0.04239401496259352,
+          "upper_fraction": 0.0,
+          "mean": 0.11739658158650335,
+          "variance": 0.0048748654116616726,
+          "effective_inputs_mean": 9.409894622316955,
+          "effective_inputs_min": 4.39189449142504,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2154088750325585,
+          "variance": 0.00023782149531253316,
+          "effective_inputs_mean": 11.32776632676595,
+          "effective_inputs_min": 4.999754520555047,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.009691604466817104,
+          "upper_fraction": 0.0,
+          "mean": 0.8749290002825657,
+          "variance": 0.23356712943385324,
+          "effective_inputs_mean": 207.137132179658,
+          "effective_inputs_min": 173.8732486456731,
+          "strong_inputs_mean": 5.5234375
+        },
+        "recurrent": {
+          "lower_fraction": 0.05922693266832918,
+          "upper_fraction": 0.0,
+          "mean": 0.1193652767809364,
+          "variance": 0.005450980752494895,
+          "effective_inputs_mean": 9.246627927725687,
+          "effective_inputs_min": 4.238123778031138,
+          "strong_inputs_mean": 0.0234375
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2254742021191523,
+          "variance": 0.0006268070227355272,
+          "effective_inputs_mean": 11.327254360129322,
+          "effective_inputs_min": 4.999337518130277,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.834780092592593,
+      4.904513888888888,
+      5.596064814814814,
+      6.77662037037037
+    ],
+    "quarter_rate_std": [
+      2.149040475305389,
+      1.4267569831630855,
+      1.7210671498651622,
+      2.2348979604456782
+    ]
+  },
+  {
+    "condition": "C_inhibitory",
+    "seed": 37,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.509259259259259,
+      "max_neuron_rate_hz": 11.296296296296296,
+      "mean_inhibitory_rate_hz": 1.456886574074074,
+      "inhibitory_weight_changed_fraction": 0.9675828047921071,
+      "inhibitory_weight_delta_mean_mv": 0.020748566205645958
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.0213221466801678,
+          "upper_fraction": 0.0,
+          "mean": 0.782314124366691,
+          "variance": 0.20564456821600202,
+          "effective_inputs_mean": 202.2225837833559,
+          "effective_inputs_min": 172.87140260251252,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03219814241486068,
+          "upper_fraction": 0.0,
+          "mean": 0.11359163194822894,
+          "variance": 0.0042879683438848655,
+          "effective_inputs_mean": 9.54232398576595,
+          "effective_inputs_min": 3.864455579980691,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.015159843772602344,
+          "upper_fraction": 0.0,
+          "mean": 0.8033731944187321,
+          "variance": 0.21019908005189775,
+          "effective_inputs_mean": 203.81549892263754,
+          "effective_inputs_min": 173.64456701102674,
+          "strong_inputs_mean": 0.1015625
+        },
+        "recurrent": {
+          "lower_fraction": 0.03777089783281734,
+          "upper_fraction": 0.0,
+          "mean": 0.11477796057087848,
+          "variance": 0.00444918703124033,
+          "effective_inputs_mean": 9.536469477179743,
+          "effective_inputs_min": 3.629096919853338,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.206734840474886,
+          "variance": 6.827813327806565e-05,
+          "effective_inputs_mean": 11.085841255942583,
+          "effective_inputs_min": 3.99994663927568,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013134673802979892,
+          "upper_fraction": 0.0,
+          "mean": 0.8231341922266561,
+          "variance": 0.21547074742657363,
+          "effective_inputs_mean": 205.02521668713825,
+          "effective_inputs_min": 173.80215772918663,
+          "strong_inputs_mean": 0.734375
+        },
+        "recurrent": {
+          "lower_fraction": 0.038390092879256967,
+          "upper_fraction": 0.0,
+          "mean": 0.11531348652425538,
+          "variance": 0.004657137004836979,
+          "effective_inputs_mean": 9.478541341596777,
+          "effective_inputs_min": 3.651659490052055,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2115899941871073,
+          "variance": 0.00019787349057598654,
+          "effective_inputs_mean": 11.085654499280569,
+          "effective_inputs_min": 3.9998818066402055,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.011427744828583828,
+          "upper_fraction": 0.0,
+          "mean": 0.8438970008097495,
+          "variance": 0.22283543274538556,
+          "effective_inputs_mean": 205.85072515928996,
+          "effective_inputs_min": 173.80682350082586,
+          "strong_inputs_mean": 2.75
+        },
+        "recurrent": {
+          "lower_fraction": 0.04953560371517028,
+          "upper_fraction": 0.0,
+          "mean": 0.1160544237298619,
+          "variance": 0.005055947578955725,
+          "effective_inputs_mean": 9.341787137199745,
+          "effective_inputs_min": 3.6001602047231365,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2181495095684074,
+          "variance": 0.0004595787084749823,
+          "effective_inputs_mean": 11.085282047799993,
+          "effective_inputs_min": 3.999737699688417,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.009605091855923622,
+          "upper_fraction": 0.0,
+          "mean": 0.8645210956605563,
+          "variance": 0.23129831081137306,
+          "effective_inputs_mean": 206.44224721328584,
+          "effective_inputs_min": 174.2798900937709,
+          "strong_inputs_mean": 4.984375
+        },
+        "recurrent": {
+          "lower_fraction": 0.04767801857585139,
+          "upper_fraction": 0.0,
+          "mean": 0.11681911880183836,
+          "variance": 0.005445088497342067,
+          "effective_inputs_mean": 9.230678349701034,
+          "effective_inputs_min": 3.506701273486355,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.220748566205646,
+          "variance": 0.0006268454576475378,
+          "effective_inputs_mean": 11.085001639321321,
+          "effective_inputs_min": 3.999579598613539,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.772569444444445,
+      4.946469907407407,
+      5.772569444444444,
+      5.5454282407407405
+    ],
+    "quarter_rate_std": [
+      2.0491157799338477,
+      1.5571586247225413,
+      1.7543958994563684,
+      2.006199212548487
+    ]
+  },
+  {
+    "condition": "C_inhibitory",
+    "seed": 53,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.722294560185185,
+      "max_neuron_rate_hz": 12.037037037037036,
+      "mean_inhibitory_rate_hz": 2.087673611111111,
+      "inhibitory_weight_changed_fraction": 1.0,
+      "inhibitory_weight_delta_mean_mv": 0.03270722867023638
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022152083698638143,
+          "upper_fraction": 0.0,
+          "mean": 0.7875937987605004,
+          "variance": 0.20510975380380703,
+          "effective_inputs_mean": 201.0017530348078,
+          "effective_inputs_min": 178.60996840818405,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03020961775585697,
+          "upper_fraction": 0.0,
+          "mean": 0.11075539542123955,
+          "variance": 0.0040945129540153205,
+          "effective_inputs_mean": 9.618730067944746,
+          "effective_inputs_min": 2.8719143142248287,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.015342802034017184,
+          "upper_fraction": 0.0,
+          "mean": 0.8093994815056517,
+          "variance": 0.2098654538736999,
+          "effective_inputs_mean": 202.58893291914762,
+          "effective_inputs_min": 179.26913417843488,
+          "strong_inputs_mean": 0.1015625
+        },
+        "recurrent": {
+          "lower_fraction": 0.03822441430332922,
+          "upper_fraction": 0.0,
+          "mean": 0.11185644077297377,
+          "variance": 0.004290306299957166,
+          "effective_inputs_mean": 9.556651163956023,
+          "effective_inputs_min": 2.943597038137628,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.208912250924593,
+          "variance": 7.19212640256613e-05,
+          "effective_inputs_mean": 11.288971768953166,
+          "effective_inputs_min": 5.999906171033708,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013034075632707932,
+          "upper_fraction": 0.0,
+          "mean": 0.8277777003169186,
+          "variance": 0.21477177060650127,
+          "effective_inputs_mean": 203.67813485454795,
+          "effective_inputs_min": 180.48983050217686,
+          "strong_inputs_mean": 0.8046875
+        },
+        "recurrent": {
+          "lower_fraction": 0.036991368680641186,
+          "upper_fraction": 0.0,
+          "mean": 0.11274673035609688,
+          "variance": 0.004424398887446622,
+          "effective_inputs_mean": 9.527737396805414,
+          "effective_inputs_min": 2.899100791949755,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2135499336176037,
+          "variance": 0.0001572932155247963,
+          "effective_inputs_mean": 11.288854581359487,
+          "effective_inputs_min": 5.999772332058706,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.011543632006546262,
+          "upper_fraction": 0.0,
+          "mean": 0.8501241615285657,
+          "variance": 0.22243206901006443,
+          "effective_inputs_mean": 204.59401692589864,
+          "effective_inputs_min": 181.21085272840642,
+          "strong_inputs_mean": 2.6484375
+        },
+        "recurrent": {
+          "lower_fraction": 0.0468557336621455,
+          "upper_fraction": 0.0,
+          "mean": 0.11455491348067208,
+          "variance": 0.0047575133034741,
+          "effective_inputs_mean": 9.454148248085886,
+          "effective_inputs_min": 2.9637353307362595,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2238015155986965,
+          "variance": 0.0004389132787241001,
+          "effective_inputs_mean": 11.288559902827064,
+          "effective_inputs_min": 5.99938645071607,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.010433105383131686,
+          "upper_fraction": 0.0,
+          "mean": 0.8725196485828274,
+          "variance": 0.23177696425820044,
+          "effective_inputs_mean": 205.16265784656048,
+          "effective_inputs_min": 181.5134120812492,
+          "strong_inputs_mean": 5.0859375
+        },
+        "recurrent": {
+          "lower_fraction": 0.04808877928483354,
+          "upper_fraction": 0.0,
+          "mean": 0.11595301240812683,
+          "variance": 0.005194141923015083,
+          "effective_inputs_mean": 9.33732974037514,
+          "effective_inputs_min": 2.9414747856199615,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2327072286702365,
+          "variance": 0.000843953817788268,
+          "effective_inputs_mean": 11.288150731743425,
+          "effective_inputs_min": 5.998851814347053,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      6.22974537037037,
+      4.47193287037037,
+      6.060474537037037,
+      6.127025462962963
+    ],
+    "quarter_rate_std": [
+      2.064437763359591,
+      1.4381856784025489,
+      1.8481900781407892,
+      1.8750039071389903
+    ]
+  },
+  {
+    "condition": "C_inhibitory",
+    "seed": 71,
+    "status": "simulated",
+    "flags": {
+      "competition": false,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.525535300925926,
+      "max_neuron_rate_hz": 13.703703703703702,
+      "mean_inhibitory_rate_hz": 1.3252314814814814,
+      "inhibitory_weight_changed_fraction": 0.9663752521856086,
+      "inhibitory_weight_delta_mean_mv": 0.021532633444871926
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.02314357155317788,
+          "upper_fraction": 0.0,
+          "mean": 0.7861071628780121,
+          "variance": 0.20635501663710315,
+          "effective_inputs_mean": 201.53506918013483,
+          "effective_inputs_min": 177.7798539688333,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.025909932140653916,
+          "upper_fraction": 0.0,
+          "mean": 0.11191116149534268,
+          "variance": 0.004258272475472156,
+          "effective_inputs_mean": 9.550514803876082,
+          "effective_inputs_min": 3.891051931464835,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.01636913415130546,
+          "upper_fraction": 0.0,
+          "mean": 0.808365535940374,
+          "variance": 0.21092833911918246,
+          "effective_inputs_mean": 203.24654263132658,
+          "effective_inputs_min": 178.91678063704774,
+          "strong_inputs_mean": 0.09375
+        },
+        "recurrent": {
+          "lower_fraction": 0.02961135101789019,
+          "upper_fraction": 0.0,
+          "mean": 0.11282219010043575,
+          "variance": 0.004410008821667035,
+          "effective_inputs_mean": 9.515773953321487,
+          "effective_inputs_min": 3.715480199022769,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.205328490473258,
+          "variance": 2.9023014482866346e-05,
+          "effective_inputs_mean": 11.617137233724883,
+          "effective_inputs_min": 4.999937576771581,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013519799965110194,
+          "upper_fraction": 0.0,
+          "mean": 0.8276728020962595,
+          "variance": 0.216308343875512,
+          "effective_inputs_mean": 204.35224460086405,
+          "effective_inputs_min": 179.2440993084471,
+          "strong_inputs_mean": 0.921875
+        },
+        "recurrent": {
+          "lower_fraction": 0.03824799506477483,
+          "upper_fraction": 0.0,
+          "mean": 0.1139714234276726,
+          "variance": 0.004577418941615312,
+          "effective_inputs_mean": 9.496178124856048,
+          "effective_inputs_min": 3.6104759927998096,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.210687725033412,
+          "variance": 0.00010341160275776157,
+          "effective_inputs_mean": 11.617020911796827,
+          "effective_inputs_min": 4.999752463059331,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012182357387916497,
+          "upper_fraction": 0.0,
+          "mean": 0.8476257093829999,
+          "variance": 0.223348324888259,
+          "effective_inputs_mean": 205.15297779372315,
+          "effective_inputs_min": 179.75416820481175,
+          "strong_inputs_mean": 2.6484375
+        },
+        "recurrent": {
+          "lower_fraction": 0.04441702652683529,
+          "upper_fraction": 0.0,
+          "mean": 0.1148715054432855,
+          "variance": 0.00487747916441642,
+          "effective_inputs_mean": 9.416455324241408,
+          "effective_inputs_min": 3.4482148606137515,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2164144363124376,
+          "variance": 0.00024108028413180274,
+          "effective_inputs_mean": 11.616809977212114,
+          "effective_inputs_min": 4.99949566452584,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.010757690294818864,
+          "upper_fraction": 0.0,
+          "mean": 0.8714075173388305,
+          "variance": 0.23298897338166902,
+          "effective_inputs_mean": 205.8346852508779,
+          "effective_inputs_min": 180.46978976290373,
+          "strong_inputs_mean": 5.4765625
+        },
+        "recurrent": {
+          "lower_fraction": 0.05367057371992597,
+          "upper_fraction": 0.0,
+          "mean": 0.11635682175088313,
+          "variance": 0.005251669610194098,
+          "effective_inputs_mean": 9.332286550231789,
+          "effective_inputs_min": 3.435952634634043,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.221532633444872,
+          "variance": 0.0003819032523668636,
+          "effective_inputs_mean": 11.61660148356118,
+          "effective_inputs_min": 4.999214902606265,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.768229166666666,
+      4.749710648148147,
+      5.339988425925926,
+      6.244212962962962
+    ],
+    "quarter_rate_std": [
+      2.0145659041559583,
+      1.524545866724256,
+      1.7948067611527871,
+      1.7724495620032965
+    ]
+  },
+  {
+    "condition": "D_combined",
+    "seed": 11,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.659649884259259,
+      "max_neuron_rate_hz": 11.666666666666666,
+      "mean_inhibitory_rate_hz": 0.8752893518518517,
+      "inhibitory_weight_changed_fraction": 0.9657027572293208,
+      "inhibitory_weight_delta_mean_mv": 0.013257330165569275
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022785250463821894,
+          "upper_fraction": 0.0,
+          "mean": 0.7845369850950403,
+          "variance": 0.20686103392162042,
+          "effective_inputs_mean": 201.792011770979,
+          "effective_inputs_min": 172.65288035670687,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.022727272727272728,
+          "upper_fraction": 0.0,
+          "mean": 0.11621740970065349,
+          "variance": 0.004468536907346327,
+          "effective_inputs_mean": 9.66751619663119,
+          "effective_inputs_min": 3.405189268251588,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999995,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.01687152133580705,
+          "upper_fraction": 0.0,
+          "mean": 0.7870262204438855,
+          "variance": 0.20188144777499478,
+          "effective_inputs_mean": 203.33659826195168,
+          "effective_inputs_min": 174.18812534436375,
+          "strong_inputs_mean": 0.0078125
+        },
+        "recurrent": {
+          "lower_fraction": 0.032555282555282554,
+          "upper_fraction": 0.0,
+          "mean": 0.11683756334062144,
+          "variance": 0.004632842893979135,
+          "effective_inputs_mean": 9.607874294846436,
+          "effective_inputs_min": 3.441539535543612,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.205124830465081,
+          "variance": 2.558623542976187e-05,
+          "effective_inputs_mean": 11.617152304917875,
+          "effective_inputs_min": 5.999854159376984,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.015016233766233766,
+          "upper_fraction": 0.0,
+          "mean": 0.7866048164333425,
+          "variance": 0.19696302781450953,
+          "effective_inputs_mean": 204.51056811730987,
+          "effective_inputs_min": 174.51582045435111,
+          "strong_inputs_mean": 0.109375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03624078624078624,
+          "upper_fraction": 0.0,
+          "mean": 0.11711580731222941,
+          "variance": 0.004737118426759186,
+          "effective_inputs_mean": 9.584848785101528,
+          "effective_inputs_min": 3.449623553654584,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2081706025229755,
+          "variance": 6.305458431981108e-05,
+          "effective_inputs_mean": 11.617100284300268,
+          "effective_inputs_min": 5.999713341944999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.013624768089053803,
+          "upper_fraction": 0.0,
+          "mean": 0.7875059278901358,
+          "variance": 0.19383811742598223,
+          "effective_inputs_mean": 205.41210478199014,
+          "effective_inputs_min": 174.81648140420126,
+          "strong_inputs_mean": 0.46875
+        },
+        "recurrent": {
+          "lower_fraction": 0.041154791154791155,
+          "upper_fraction": 0.0,
+          "mean": 0.11792937819298689,
+          "variance": 0.004919736173410899,
+          "effective_inputs_mean": 9.555578411762616,
+          "effective_inputs_min": 3.485689211821026,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.211731542432062,
+          "variance": 0.00013922746577008452,
+          "effective_inputs_mean": 11.616996912901655,
+          "effective_inputs_min": 5.999499387605563,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.013044990723562152,
+          "upper_fraction": 0.0,
+          "mean": 0.7875386824009616,
+          "variance": 0.19162975581540856,
+          "effective_inputs_mean": 205.97711529163837,
+          "effective_inputs_min": 175.00746193974751,
+          "strong_inputs_mean": 1.25
+        },
+        "recurrent": {
+          "lower_fraction": 0.05098280098280098,
+          "upper_fraction": 0.0,
+          "mean": 0.11782441939739789,
+          "variance": 0.005133785811802797,
+          "effective_inputs_mean": 9.459275206588305,
+          "effective_inputs_min": 3.476944382605373,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2132573301655696,
+          "variance": 0.00019328889455603432,
+          "effective_inputs_mean": 11.616910767264526,
+          "effective_inputs_min": 5.999257056059328,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.201099537037036,
+      4.318576388888888,
+      4.5298032407407405,
+      4.589120370370369
+    ],
+    "quarter_rate_std": [
+      2.04701200192169,
+      1.5023011886883475,
+      1.5260059773263872,
+      1.5310951462809292
+    ]
+  },
+  {
+    "condition": "D_combined",
+    "seed": 23,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 5.01880787037037,
+      "max_neuron_rate_hz": 10.185185185185185,
+      "mean_inhibitory_rate_hz": 1.2962962962962963,
+      "inhibitory_weight_changed_fraction": 0.976551724137931,
+      "inhibitory_weight_delta_mean_mv": 0.018535676761631467
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.021003298038534977,
+          "upper_fraction": 0.0,
+          "mean": 0.789457199735207,
+          "variance": 0.20705739824249442,
+          "effective_inputs_mean": 202.8174793753396,
+          "effective_inputs_min": 171.01988325504388,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.02805486284289277,
+          "upper_fraction": 0.0,
+          "mean": 0.11410455504858535,
+          "variance": 0.004207128230956954,
+          "effective_inputs_mean": 9.572868384820616,
+          "effective_inputs_min": 4.234348371773737,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.328124999999995,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.01692414511369554,
+          "upper_fraction": 0.0,
+          "mean": 0.7923283523136863,
+          "variance": 0.20207127313874937,
+          "effective_inputs_mean": 204.4071292489811,
+          "effective_inputs_min": 171.9472694829775,
+          "strong_inputs_mean": 0.0234375
+        },
+        "recurrent": {
+          "lower_fraction": 0.03366583541147132,
+          "upper_fraction": 0.0,
+          "mean": 0.11559664253845563,
+          "variance": 0.00442780373693341,
+          "effective_inputs_mean": 9.531147446618931,
+          "effective_inputs_min": 4.079237952684346,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.206892917895434,
+          "variance": 5.301711907511876e-05,
+          "effective_inputs_mean": 11.328053511805061,
+          "effective_inputs_min": 4.999952877516877,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.014002198692356652,
+          "upper_fraction": 0.0,
+          "mean": 0.7911408240121076,
+          "variance": 0.19702475302454522,
+          "effective_inputs_mean": 205.50894323617004,
+          "effective_inputs_min": 172.39776156639513,
+          "strong_inputs_mean": 0.203125
+        },
+        "recurrent": {
+          "lower_fraction": 0.03740648379052369,
+          "upper_fraction": 0.0,
+          "mean": 0.11646159450048359,
+          "variance": 0.004572524932406795,
+          "effective_inputs_mean": 9.51141447450669,
+          "effective_inputs_min": 4.345640937451984,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.210393418227252,
+          "variance": 0.00011361437175766263,
+          "effective_inputs_mean": 11.327973473447798,
+          "effective_inputs_min": 4.999881514914713,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012034947636405717,
+          "upper_fraction": 0.0,
+          "mean": 0.7920769889741044,
+          "variance": 0.19376984519590873,
+          "effective_inputs_mean": 206.44154114150234,
+          "effective_inputs_min": 173.04080020255944,
+          "strong_inputs_mean": 0.5234375
+        },
+        "recurrent": {
+          "lower_fraction": 0.046758104738154616,
+          "upper_fraction": 0.0,
+          "mean": 0.11720183086977447,
+          "variance": 0.004833127146215777,
+          "effective_inputs_mean": 9.419812985447235,
+          "effective_inputs_min": 4.269383030766679,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.212345232854579,
+          "variance": 0.00015748697648924228,
+          "effective_inputs_mean": 11.327900503109246,
+          "effective_inputs_min": 4.999802864885965,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.011803506335705607,
+          "upper_fraction": 0.0,
+          "mean": 0.7917189272897107,
+          "variance": 0.19110342327095894,
+          "effective_inputs_mean": 207.07219577674584,
+          "effective_inputs_min": 173.51445292572427,
+          "strong_inputs_mean": 1.1953125
+        },
+        "recurrent": {
+          "lower_fraction": 0.06234413965087282,
+          "upper_fraction": 0.0,
+          "mean": 0.118630579616337,
+          "variance": 0.005207201362201294,
+          "effective_inputs_mean": 9.323104648522339,
+          "effective_inputs_min": 4.168472287356834,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2185356767616313,
+          "variance": 0.0003779854732234491,
+          "effective_inputs_mean": 11.327605092637011,
+          "effective_inputs_min": 4.99946348381652,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.617766203703703,
+      4.360532407407407,
+      4.539930555555555,
+      5.557002314814815
+    ],
+    "quarter_rate_std": [
+      2.042196399708568,
+      1.2350918635185533,
+      1.3172057793436516,
+      1.77902156977029
+    ]
+  },
+  {
+    "condition": "D_combined",
+    "seed": 37,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.786964699074074,
+      "max_neuron_rate_hz": 10.555555555555555,
+      "mean_inhibitory_rate_hz": 1.1082175925925926,
+      "inhibitory_weight_changed_fraction": 0.9675828047921071,
+      "inhibitory_weight_delta_mean_mv": 0.015710222570073734
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.0213221466801678,
+          "upper_fraction": 0.0,
+          "mean": 0.782314124366691,
+          "variance": 0.20564456821600202,
+          "effective_inputs_mean": 202.2225837833559,
+          "effective_inputs_min": 172.87140260251252,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03219814241486068,
+          "upper_fraction": 0.0,
+          "mean": 0.11359163194822894,
+          "variance": 0.0042879683438848655,
+          "effective_inputs_mean": 9.54232398576595,
+          "effective_inputs_min": 3.864455579980691,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.085937499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.015767394763489078,
+          "upper_fraction": 0.0,
+          "mean": 0.7850623477710238,
+          "variance": 0.20059756201509563,
+          "effective_inputs_mean": 203.8279299691597,
+          "effective_inputs_min": 173.5395746083283,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.042105263157894736,
+          "upper_fraction": 0.0,
+          "mean": 0.11476802691221302,
+          "variance": 0.00445480311444155,
+          "effective_inputs_mean": 9.529523188293233,
+          "effective_inputs_min": 3.8185212807153723,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2063949434934673,
+          "variance": 6.002767940176805e-05,
+          "effective_inputs_mean": 11.085855846024646,
+          "effective_inputs_min": 3.999956081720382,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.014234051786489224,
+          "upper_fraction": 0.0,
+          "mean": 0.7848696251180904,
+          "variance": 0.19604343167940447,
+          "effective_inputs_mean": 204.9466688521123,
+          "effective_inputs_min": 173.75967372219915,
+          "strong_inputs_mean": 0.1953125
+        },
+        "recurrent": {
+          "lower_fraction": 0.04643962848297214,
+          "upper_fraction": 0.0,
+          "mean": 0.11510190713740563,
+          "variance": 0.004610476326434338,
+          "effective_inputs_mean": 9.47478069345929,
+          "effective_inputs_min": 3.804487678373275,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2099549674149346,
+          "variance": 0.00015276233909295115,
+          "effective_inputs_mean": 11.085718471557584,
+          "effective_inputs_min": 3.9998763764947496,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012469260812961088,
+          "upper_fraction": 0.0,
+          "mean": 0.7843116258067413,
+          "variance": 0.19273294515788034,
+          "effective_inputs_mean": 205.72131271439616,
+          "effective_inputs_min": 173.9625508057929,
+          "strong_inputs_mean": 0.6171875
+        },
+        "recurrent": {
+          "lower_fraction": 0.04520123839009288,
+          "upper_fraction": 0.0,
+          "mean": 0.11578832361774578,
+          "variance": 0.00488314117338626,
+          "effective_inputs_mean": 9.398630620068,
+          "effective_inputs_min": 3.3902929365999697,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2147933734370886,
+          "variance": 0.000332496992067687,
+          "effective_inputs_mean": 11.08545721894307,
+          "effective_inputs_min": 3.9997617519008593,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.011312020830319687,
+          "upper_fraction": 0.0,
+          "mean": 0.7845886137089635,
+          "variance": 0.19078539039088674,
+          "effective_inputs_mean": 206.2610288212514,
+          "effective_inputs_min": 174.0964006372204,
+          "strong_inputs_mean": 1.390625
+        },
+        "recurrent": {
+          "lower_fraction": 0.047058823529411764,
+          "upper_fraction": 0.0,
+          "mean": 0.11641189617535123,
+          "variance": 0.005111141798186086,
+          "effective_inputs_mean": 9.343966456714162,
+          "effective_inputs_min": 3.5489828550108204,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2157102225700736,
+          "variance": 0.00039742258170998767,
+          "effective_inputs_mean": 11.085345898891907,
+          "effective_inputs_min": 3.9996349780285536,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.577256944444445,
+      4.3865740740740735,
+      4.858217592592592,
+      4.325810185185185
+    ],
+    "quarter_rate_std": [
+      1.9667238133379952,
+      1.3187843540535997,
+      1.3884035369167258,
+      1.4974426600747563
+    ]
+  },
+  {
+    "condition": "D_combined",
+    "seed": 53,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.98951099537037,
+      "max_neuron_rate_hz": 12.037037037037036,
+      "mean_inhibitory_rate_hz": 1.7086226851851851,
+      "inhibitory_weight_changed_fraction": 1.0,
+      "inhibitory_weight_delta_mean_mv": 0.025878804263858184
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.022152083698638143,
+          "upper_fraction": 0.0,
+          "mean": 0.7875937987605004,
+          "variance": 0.20510975380380703,
+          "effective_inputs_mean": 201.0017530348078,
+          "effective_inputs_min": 178.60996840818405,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03020961775585697,
+          "upper_fraction": 0.0,
+          "mean": 0.11075539542123955,
+          "variance": 0.0040945129540153205,
+          "effective_inputs_mean": 9.618730067944746,
+          "effective_inputs_min": 2.8719143142248287,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999993,
+          "variance": 7.888609052210118e-31,
+          "effective_inputs_mean": 11.289062499999996,
+          "effective_inputs_min": 5.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.01607341165468467,
+          "upper_fraction": 0.0,
+          "mean": 0.7899098051275367,
+          "variance": 0.199870294667402,
+          "effective_inputs_mean": 202.57177890620505,
+          "effective_inputs_min": 179.33544387010878,
+          "strong_inputs_mean": 0.015625
+        },
+        "recurrent": {
+          "lower_fraction": 0.03514180024660912,
+          "upper_fraction": 0.0,
+          "mean": 0.11174724364688988,
+          "variance": 0.00423750731877483,
+          "effective_inputs_mean": 9.585963386086986,
+          "effective_inputs_min": 3.075121716919125,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2084599527235804,
+          "variance": 6.754999585906909e-05,
+          "effective_inputs_mean": 11.288976573030173,
+          "effective_inputs_min": 5.999920970973463,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013413992635455023,
+          "upper_fraction": 0.0,
+          "mean": 0.7907264698985118,
+          "variance": 0.19574571157572157,
+          "effective_inputs_mean": 203.68988929238026,
+          "effective_inputs_min": 180.7472154301931,
+          "strong_inputs_mean": 0.2421875
+        },
+        "recurrent": {
+          "lower_fraction": 0.03514180024660912,
+          "upper_fraction": 0.0,
+          "mean": 0.11246286298104079,
+          "variance": 0.004353635786666916,
+          "effective_inputs_mean": 9.55848280271303,
+          "effective_inputs_min": 3.0395272080156777,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.212251945717873,
+          "variance": 0.00013490874942589338,
+          "effective_inputs_mean": 11.288881620362558,
+          "effective_inputs_min": 5.999812663138335,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.012800280554094337,
+          "upper_fraction": 0.0,
+          "mean": 0.7909099621945911,
+          "variance": 0.19232263888809262,
+          "effective_inputs_mean": 204.56750689972716,
+          "effective_inputs_min": 181.81569103787191,
+          "strong_inputs_mean": 0.75
+        },
+        "recurrent": {
+          "lower_fraction": 0.035758323057953144,
+          "upper_fraction": 0.0,
+          "mean": 0.11396731049772962,
+          "variance": 0.00454904304962273,
+          "effective_inputs_mean": 9.528512529491316,
+          "effective_inputs_min": 3.565960498554292,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2197708115982935,
+          "variance": 0.0003318919670337864,
+          "effective_inputs_mean": 11.288670241729758,
+          "effective_inputs_min": 5.999484499001716,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.011514407621719562,
+          "upper_fraction": 0.0,
+          "mean": 0.7901514787294646,
+          "variance": 0.19012492519709334,
+          "effective_inputs_mean": 205.02714858076183,
+          "effective_inputs_min": 181.56354592499102,
+          "strong_inputs_mean": 1.421875
+        },
+        "recurrent": {
+          "lower_fraction": 0.04254007398273736,
+          "upper_fraction": 0.0,
+          "mean": 0.11510128700140462,
+          "variance": 0.004833915411511173,
+          "effective_inputs_mean": 9.467919769177062,
+          "effective_inputs_min": 3.1925854964341513,
+          "strong_inputs_mean": 0.015625
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.225878804263858,
+          "variance": 0.0005834494872650051,
+          "effective_inputs_mean": 11.288421581120877,
+          "effective_inputs_min": 5.999118370318049,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.99537037037037,
+      4.010416666666667,
+      5.111400462962962,
+      4.840856481481481
+    ],
+    "quarter_rate_std": [
+      1.9827844885025616,
+      1.2976261160100404,
+      1.517985566576923,
+      1.4703601619360034
+    ]
+  },
+  {
+    "condition": "D_combined",
+    "seed": 71,
+    "status": "simulated",
+    "flags": {
+      "competition": true,
+      "inhibitory_plasticity": true
+    },
+    "health": {
+      "unhealthy": false,
+      "active_neuron_fraction": 1.0,
+      "mean_rate_hz": 4.7573061342592595,
+      "max_neuron_rate_hz": 13.518518518518517,
+      "mean_inhibitory_rate_hz": 1.0966435185185184,
+      "inhibitory_weight_changed_fraction": 0.9663752521856086,
+      "inhibitory_weight_delta_mean_mv": 0.01745411413840177
+    },
+    "weight_checkpoints": [
+      {
+        "fraction": 0.0,
+        "input": {
+          "lower_fraction": 0.02314357155317788,
+          "upper_fraction": 0.0,
+          "mean": 0.7861071628780121,
+          "variance": 0.20635501663710315,
+          "effective_inputs_mean": 201.53506918013483,
+          "effective_inputs_min": 177.7798539688333,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.025909932140653916,
+          "upper_fraction": 0.0,
+          "mean": 0.11191116149534268,
+          "variance": 0.004258272475472156,
+          "effective_inputs_mean": 9.550514803876082,
+          "effective_inputs_min": 3.891051931464835,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.617187499999996,
+          "effective_inputs_min": 4.999999999999999,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.25,
+        "input": {
+          "lower_fraction": 0.016718032214921207,
+          "upper_fraction": 0.0,
+          "mean": 0.7890666942537403,
+          "variance": 0.20092646894261137,
+          "effective_inputs_mean": 203.24028157215636,
+          "effective_inputs_min": 178.8454363220516,
+          "strong_inputs_mean": 0.015625
+        },
+        "recurrent": {
+          "lower_fraction": 0.028994447871684145,
+          "upper_fraction": 0.0,
+          "mean": 0.11282166311748888,
+          "variance": 0.0043970244888806645,
+          "effective_inputs_mean": 9.527629320294114,
+          "effective_inputs_min": 3.771773172049566,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2050188859471205,
+          "variance": 2.6001136230295386e-05,
+          "effective_inputs_mean": 11.617142595787953,
+          "effective_inputs_min": 4.999950055893562,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.5,
+        "input": {
+          "lower_fraction": 0.013955922544629877,
+          "upper_fraction": 0.0,
+          "mean": 0.7888318120754738,
+          "variance": 0.19654107694776207,
+          "effective_inputs_mean": 204.30206509769476,
+          "effective_inputs_min": 179.75212196228304,
+          "strong_inputs_mean": 0.171875
+        },
+        "recurrent": {
+          "lower_fraction": 0.03578038247995065,
+          "upper_fraction": 0.0,
+          "mean": 0.11367331142769754,
+          "variance": 0.004557081783764089,
+          "effective_inputs_mean": 9.494607871075347,
+          "effective_inputs_min": 3.6966034470070914,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.209401677112893,
+          "variance": 8.144664779827762e-05,
+          "effective_inputs_mean": 11.61705682293205,
+          "effective_inputs_min": 4.999829353008908,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 0.75,
+        "input": {
+          "lower_fraction": 0.013054602546955865,
+          "upper_fraction": 0.0,
+          "mean": 0.7888121162271323,
+          "variance": 0.1933384167267899,
+          "effective_inputs_mean": 205.10546365434547,
+          "effective_inputs_min": 180.53250217540275,
+          "strong_inputs_mean": 0.65625
+        },
+        "recurrent": {
+          "lower_fraction": 0.04256631708821715,
+          "upper_fraction": 0.0,
+          "mean": 0.11440023433708944,
+          "variance": 0.004737916202624772,
+          "effective_inputs_mean": 9.463099296773024,
+          "effective_inputs_min": 3.5087455583135356,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2137803293460507,
+          "variance": 0.00015589500372937642,
+          "effective_inputs_mean": 11.61695757909775,
+          "effective_inputs_min": 4.999699609629773,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.012124207710647206,
+          "upper_fraction": 0.0,
+          "mean": 0.7887394300717208,
+          "variance": 0.19097287939290375,
+          "effective_inputs_mean": 205.69759888763858,
+          "effective_inputs_min": 181.0928454599604,
+          "strong_inputs_mean": 1.265625
+        },
+        "recurrent": {
+          "lower_fraction": 0.05367057371992597,
+          "upper_fraction": 0.0,
+          "mean": 0.11550242615373396,
+          "variance": 0.004972434915803064,
+          "effective_inputs_mean": 9.41382247586102,
+          "effective_inputs_min": 3.1981726712595733,
+          "strong_inputs_mean": 0.0078125
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.217454114138402,
+          "variance": 0.00024298940278577035,
+          "effective_inputs_mean": 11.616831526990351,
+          "effective_inputs_min": 4.999593390157134,
+          "strong_inputs_mean": 0.0
+        }
+      }
+    ],
+    "quarter_rate_mean": [
+      5.562789351851852,
+      4.194155092592593,
+      4.425636574074074,
+      4.846643518518518
+    ],
+    "quarter_rate_std": [
+      1.9128274899243651,
+      1.394777225410984,
+      1.4863274050351871,
+      1.3896813663123233
+    ]
+  }
+]

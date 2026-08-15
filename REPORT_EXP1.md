@@ -12,7 +12,7 @@ The question was whether an initially generic recurrent E/I spiking network, usi
 
 Four colors and four shapes were rendered as centered 16×16 RGB images. A noisy Poisson encoder operated directly on the 768 RGB pixel values. The learner was never given color channels, shape channels, labels, task loss, or probe feedback. The diagonal conjunctions `(0,0)`, `(1,1)`, `(2,2)`, and `(3,3)` were withheld during exposure.
 
-Each network contained 128 excitatory and 32 inhibitory LIF neurons. Brian2 implemented pixel→E, E→E, E→I and I→E synapses, event-driven pre/post STDP on pixel→E and E→E weights, adaptive excitatory thresholds, and spike monitoring. Learning used 240 presentations of familiar conjunctions. The exact constants and five seeds (`11, 23, 37, 53, 71`) are in `configs/experiment.json`.
+Each network contained 128 excitatory and 32 inhibitory LIF neurons. Brian2 implemented pixel→E, E→E, E→I and I→E synapses, event-driven pre/post STDP on pixel→E and E→E weights, adaptive excitatory thresholds, and spike monitoring. Learning used 240 presentations of familiar conjunctions. The exact constants and five seeds (`11, 23, 37, 53, 71`) are in `configs/experiment1.json`.
 
 Three matched conditions were run for every seed:
 
@@ -26,7 +26,7 @@ The initial Brian2 parameterization was silent and failed the activity gate. Inp
 
 ## Mechanism gates
 
-All gates passed before the study. The quantitative record is `results/mechanism_gates.json`.
+All gates passed before the study. The quantitative record is `results/experiment1/mechanism_gates.json`.
 
 | Gate | Measurement | Outcome |
 | --- | ---: | --- |
@@ -42,7 +42,7 @@ In the five full plastic runs, mean quarter-wise E rates were 6.90, 5.57, 6.71 a
 
 ## Representation results
 
-Values are seed means with two-sided 95% Student-t confidence intervals over the five fixed seeds. Full seed distributions are in `results/summary.json`.
+Values are seed means with two-sided 95% Student-t confidence intervals over the five fixed seeds. Full seed distributions are in `results/experiment1/summary.json`.
 
 | Measure | Random | Static exposure | STDP + homeostasis |
 | --- | ---: | ---: | ---: |
@@ -62,7 +62,7 @@ For every withheld `(color, shape)` response, an additive prediction was constru
 
 Weighted greedy modularity detected 6–7 partitions per learned graph with mean modularity 0.194. Degree-preserving rewiring plus weight shuffling produced mean modularity 0.195 and mean 95th-null value 0.202; no plastic seed was significant (empirical p values 0.381, 0.524, 1.000, 0.619 and 0.429). Although activity variance within the algorithmic partitions was color-dominated, the partitions cannot be claimed as emergent neural communities because their graph structure did not exceed the null.
 
-Consequently, no causal community-lesion result is interpreted or reported. The predefined rule requires both a graph-significant community and independently measured factor selectivity; the first condition was not met. `results/metrics.json` records this exclusion explicitly.
+Consequently, no causal community-lesion result is interpreted or reported. The predefined rule requires both a graph-significant community and independently measured factor selectivity; the first condition was not met. `results/experiment1/metrics.json` records this exclusion explicitly.
 
 ## Interpretation and limitations
 

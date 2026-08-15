@@ -1,0 +1,318 @@
+{
+  "passed": true,
+  "checks": {
+    "recurrent_excitation": {
+      "target_peak_mv": -63.24937465437379,
+      "control_peak_mv": -65.0,
+      "recurrent_effect_mv": 1.7506253456262115,
+      "passed": true
+    },
+    "fixed_inhibitory_suppression": {
+      "control_spikes": 7,
+      "inhibited_spikes": 0,
+      "suppression_fraction": 1.0,
+      "passed": true
+    },
+    "excitatory_bidirectional_stdp": {
+      "causal_delta": 0.006065306597126341,
+      "anticausal_delta": -0.006368571926982647,
+      "passed": true
+    },
+    "heterosynaptic_competition": {
+      "resource_error_before": 0.04621812310135041,
+      "resource_error_after": 0.0002780476257529277,
+      "weights_increased_fraction": 0.6278690434579983,
+      "weights_decreased_fraction": 0.3721309565420016,
+      "passed": true
+    },
+    "inhibitory_stdp": {
+      "paired_delta_mv": 0.0007330613194249658,
+      "pre_only_delta_mv": -0.00048000000000048004,
+      "passed": true
+    }
+  },
+  "condition_health": {
+    "A_baseline": {
+      "health": {
+        "unhealthy": false,
+        "active_neuron_fraction": 1.0,
+        "mean_rate_hz": 5.714699074074074,
+        "max_neuron_rate_hz": 15.74074074074074,
+        "mean_inhibitory_rate_hz": 1.4395254629629628,
+        "inhibitory_weight_changed_fraction": 0.0,
+        "inhibitory_weight_delta_mean_mv": 0.0
+      },
+      "final_weights": {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.016606183771229497,
+          "upper_fraction": 0.0,
+          "mean": 0.8046676684046599,
+          "variance": 0.20814043722290118,
+          "effective_inputs_mean": 203.7528859063089,
+          "effective_inputs_min": 179.04560986269857,
+          "strong_inputs_mean": 0.0234375
+        },
+        "recurrent": {
+          "lower_fraction": 0.028203556100551808,
+          "upper_fraction": 0.0,
+          "mean": 0.11297471783529127,
+          "variance": 0.004414585480078521,
+          "effective_inputs_mean": 9.579578107700874,
+          "effective_inputs_min": 4.044917500646285,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.445312499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.4453125
+        }
+      },
+      "quarter_rate_means": [
+        5.598958333333334,
+        5.99681712962963,
+        6.604456018518518,
+        4.658564814814815
+      ],
+      "passed": true
+    },
+    "B_competition": {
+      "health": {
+        "unhealthy": false,
+        "active_neuron_fraction": 1.0,
+        "mean_rate_hz": 5.5356626157407405,
+        "max_neuron_rate_hz": 15.74074074074074,
+        "mean_inhibitory_rate_hz": 1.323784722222222,
+        "inhibitory_weight_changed_fraction": 0.0,
+        "inhibitory_weight_delta_mean_mv": 0.0
+      },
+      "final_weights": {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.016954565248947596,
+          "upper_fraction": 0.0,
+          "mean": 0.7893239349998739,
+          "variance": 0.20019986221974131,
+          "effective_inputs_mean": 203.75681953027907,
+          "effective_inputs_min": 179.08564630602726,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03310852237890864,
+          "upper_fraction": 0.0,
+          "mean": 0.11289806778711461,
+          "variance": 0.00441302624246955,
+          "effective_inputs_mean": 9.581441259045203,
+          "effective_inputs_min": 3.962966174915132,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.1999999999999997,
+          "variance": 1.9721522630525295e-31,
+          "effective_inputs_mean": 11.445312499999996,
+          "effective_inputs_min": 4.0,
+          "strong_inputs_mean": 11.4453125
+        }
+      },
+      "quarter_rate_means": [
+        5.570023148148147,
+        5.881076388888889,
+        6.30787037037037,
+        4.383680555555555
+      ],
+      "passed": true
+    },
+    "C_inhibitory": {
+      "health": {
+        "unhealthy": false,
+        "active_neuron_fraction": 1.0,
+        "mean_rate_hz": 5.716507523148148,
+        "max_neuron_rate_hz": 15.74074074074074,
+        "mean_inhibitory_rate_hz": 1.4395254629629628,
+        "inhibitory_weight_changed_fraction": 0.9085324232081912,
+        "inhibitory_weight_delta_mean_mv": 0.004314216548952045
+      },
+      "final_weights": {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.016577151981419656,
+          "upper_fraction": 0.0,
+          "mean": 0.8046648863684388,
+          "variance": 0.20812999599739002,
+          "effective_inputs_mean": 203.7551245213391,
+          "effective_inputs_min": 179.04560986269857,
+          "strong_inputs_mean": 0.0234375
+        },
+        "recurrent": {
+          "lower_fraction": 0.028203556100551808,
+          "upper_fraction": 0.0,
+          "mean": 0.11294905961595005,
+          "variance": 0.004409270787386197,
+          "effective_inputs_mean": 9.58218715695956,
+          "effective_inputs_min": 4.044917500646285,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.204314216548952,
+          "variance": 2.1569878741948262e-05,
+          "effective_inputs_mean": 11.44527763275206,
+          "effective_inputs_min": 3.9999984495638445,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      "quarter_rate_means": [
+        5.598958333333334,
+        5.989583333333333,
+        6.604456018518518,
+        4.6730324074074066
+      ],
+      "passed": true
+    },
+    "D_combined": {
+      "health": {
+        "unhealthy": false,
+        "active_neuron_fraction": 1.0,
+        "mean_rate_hz": 5.5356626157407405,
+        "max_neuron_rate_hz": 15.74074074074074,
+        "mean_inhibitory_rate_hz": 1.323784722222222,
+        "inhibitory_weight_changed_fraction": 0.9051194539249147,
+        "inhibitory_weight_delta_mean_mv": 0.0038938259716640514
+      },
+      "final_weights": {
+        "fraction": 1.0,
+        "input": {
+          "lower_fraction": 0.016954565248947596,
+          "upper_fraction": 0.0,
+          "mean": 0.789325840105478,
+          "variance": 0.20020340940266593,
+          "effective_inputs_mean": 203.7560274373771,
+          "effective_inputs_min": 179.09044898661307,
+          "strong_inputs_mean": 0.0
+        },
+        "recurrent": {
+          "lower_fraction": 0.03310852237890864,
+          "upper_fraction": 0.0,
+          "mean": 0.11286323256195097,
+          "variance": 0.004411139746533183,
+          "effective_inputs_mean": 9.580116241634457,
+          "effective_inputs_min": 3.9629675574963676,
+          "strong_inputs_mean": 0.0
+        },
+        "inhibitory": {
+          "lower_fraction": 0.0,
+          "upper_fraction": 0.0,
+          "mean": 2.2038938259716643,
+          "variance": 1.896816995771703e-05,
+          "effective_inputs_mean": 11.445281817100511,
+          "effective_inputs_min": 3.9999996231275965,
+          "strong_inputs_mean": 0.0
+        }
+      },
+      "quarter_rate_means": [
+        5.570023148148147,
+        5.881076388888889,
+        6.30787037037037,
+        4.383680555555555
+      ],
+      "passed": true
+    }
+  },
+  "python": "3.13.7 (main, Sep 18 2025, 22:52:34) [Clang 20.1.4 ]",
+  "brian2": "2.10.1",
+  "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+  "config": {
+    "protocol_version": "experiment-2-factorial-1.0-frozen",
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "conditions": {
+      "A_baseline": {
+        "competition": false,
+        "inhibitory_plasticity": false
+      },
+      "B_competition": {
+        "competition": true,
+        "inhibitory_plasticity": false
+      },
+      "C_inhibitory": {
+        "competition": false,
+        "inhibitory_plasticity": true
+      },
+      "D_combined": {
+        "competition": true,
+        "inhibitory_plasticity": true
+      }
+    },
+    "held_out": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "n_exc": 128,
+    "n_inh": 32,
+    "dt_ms": 0.5,
+    "p_input": 0.35,
+    "p_ee": 0.1,
+    "p_ei": 0.3,
+    "p_ie": 0.35,
+    "wmax_in_mv": 3.5,
+    "wmax_rec_mv": 0.65,
+    "w_ei_mv": 2.4,
+    "w_ie_mv": 2.2,
+    "a_plus_mv": 0.01,
+    "a_plus_rec_mv": 0.004,
+    "ltd_ratio": 1.05,
+    "threshold_mv": -52.0,
+    "theta_jump_mv": 0.08,
+    "homeo_tau_ms": 8000,
+    "competition_rate": 0.12,
+    "istdp_eta_mv": 0.002,
+    "istdp_alpha": 0.24,
+    "istdp_tau_ms": 20,
+    "istdp_wmin_mv": 0.1,
+    "istdp_wmax_mv": 5.0,
+    "peak_hz": 85,
+    "background_hz": 1.5,
+    "train_presentations": 240,
+    "presentation_ms": 70,
+    "blank_ms": 20,
+    "test_repeats": 12,
+    "test_ms": 80,
+    "test_blank_ms": 25,
+    "permutations": 100,
+    "graph_nulls": 100,
+    "health": {
+      "max_lower_fraction": 0.7,
+      "max_upper_fraction": 0.3,
+      "min_effective_inputs": 5.0,
+      "min_active_neuron_fraction": 0.25,
+      "min_mean_rate_hz": 0.1,
+      "max_neuron_rate_hz": 150.0
+    }
+  }
+}

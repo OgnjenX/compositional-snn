@@ -1,0 +1,29 @@
+{
+  "protocol_version": "experiment-2-factorial-1.0-frozen",
+  "seeds": [11, 23, 37, 53, 71],
+  "conditions": {
+    "A_baseline": {"competition": false, "inhibitory_plasticity": false},
+    "B_competition": {"competition": true, "inhibitory_plasticity": false},
+    "C_inhibitory": {"competition": false, "inhibitory_plasticity": true},
+    "D_combined": {"competition": true, "inhibitory_plasticity": true}
+  },
+  "held_out": [[0,0],[1,1],[2,2],[3,3]],
+  "n_exc": 128, "n_inh": 32, "dt_ms": 0.5,
+  "p_input": 0.35, "p_ee": 0.10, "p_ei": 0.30, "p_ie": 0.35,
+  "wmax_in_mv": 3.50, "wmax_rec_mv": 0.65,
+  "w_ei_mv": 2.40, "w_ie_mv": 2.20,
+  "a_plus_mv": 0.010, "a_plus_rec_mv": 0.004, "ltd_ratio": 1.05,
+  "threshold_mv": -52.0, "theta_jump_mv": 0.08, "homeo_tau_ms": 8000,
+  "competition_rate": 0.12,
+  "istdp_eta_mv": 0.002, "istdp_alpha": 0.24,
+  "istdp_tau_ms": 20, "istdp_wmin_mv": 0.10, "istdp_wmax_mv": 5.00,
+  "peak_hz": 85, "background_hz": 1.5,
+  "train_presentations": 240, "presentation_ms": 70, "blank_ms": 20,
+  "test_repeats": 12, "test_ms": 80, "test_blank_ms": 25,
+  "permutations": 100, "graph_nulls": 100,
+  "health": {
+    "max_lower_fraction": 0.70, "max_upper_fraction": 0.30,
+    "min_effective_inputs": 5.0, "min_active_neuron_fraction": 0.25,
+    "min_mean_rate_hz": 0.1, "max_neuron_rate_hz": 150.0
+  }
+}

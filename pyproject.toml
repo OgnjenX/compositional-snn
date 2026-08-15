@@ -9,10 +9,14 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=8"]
+test = [
+  "pytest>=8",
+  "scipy-stubs>=1.18; python_version >= '3.12'",
+]
 
 [project.scripts]
 compositional-snn = "compositional_snn.run:main"
+compositional-snn-exp2 = "compositional_snn.experiment2_run:main"
 
 [build-system]
 requires = ["setuptools>=68"]
