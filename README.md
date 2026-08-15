@@ -1,27 +1,50 @@
-# Compositional structure in a locally learning SNN
+# Compositional structure in locally learning SNNs
 
-This repository asks whether an initially generic recurrent spiking network can learn reusable color and shape structure from a compositional visual world using only local biologically plausible plasticity—without labels, task reward, or probe feedback.
+This repository asks which biologically local learning principles let a recurrent spiking network discover multiple reusable factors from raw sensory experience—without labels, reward, task loss or probe feedback.
 
-The model uses Brian2 for LIF excitatory/inhibitory dynamics, pixel→E input, recurrent E→E/E→I/I→E connectivity, pair-based STDP, intrinsic firing-rate adaptation, and spike monitoring. Stimuli are rendered 16×16 RGB objects; the SNN receives raw pixel spike rates, not factor one-hot channels. scikit-learn is imported only after learning is frozen, for diagnostic probes.
+Brian2 implements all LIF dynamics, E/I recurrence, sensory synapses, STDP, inhibitory plasticity, intrinsic adaptation and spike monitoring. Objects are rendered as 16×16 RGB images and encoded directly into pixel-derived Poisson spikes. scikit-learn, scipy and networkx are used only after every learning mechanism is frozen.
 
-The earlier custom-loop experiment is retained in Git history at commit `e0c9ab9`; it is not present in the current tree and its conclusion is withdrawn because reset handling disabled recurrence and LTD.
+## Experiment history
+
+### Experiment 1 — established baseline
+
+Ordinary pair-STDP plus threshold homeostasis strengthened color transfer but did not reliably learn reusable shape, improve withheld conjunctions, or create recurrent modules above graph nulls. It remains intact in:
+
+- `configs/experiment1.json`
+- `results/experiment1/`
+- `REPORT_EXP1.md`
+
+### Experiment 2 — 2×2 local-mechanism factorial
+
+Experiment 2 compared baseline STDP against heterosynaptic afferent-resource competition, Vogels-style local I→E plasticity, and their combination using paired seeds.
+
+**Result:** none produced more balanced reusable factors. Competition did not improve shape transfer and reduced shape-selective variance and additive held-out prediction. Inhibitory plasticity changed 97.5% of I→E weights but left the representation close to baseline. The combination inherited the competition result. See `REPORT_EXP2.md`.
+
+The invalid pre-Brian2 custom loop exists only in Git history at `e0c9ab9`; its conclusion remains withdrawn.
 
 ## Reproduce
 
 ```bash
 uv sync --extra test
+
+# Experiment 1
 uv run python -m compositional_snn.run
+
+# Experiment 2: gates, sealed simulation, then post-hoc analysis
+uv run python -m compositional_snn.experiment2_run --phase validate
+uv run python -m compositional_snn.experiment2_run --phase simulate
+uv run python -m compositional_snn.experiment2_run --phase analyze
 ```
 
-The command runs mechanism gates first. The three-condition, five-seed experiment begins only after recurrence, inhibition, bidirectional STDP, activity/homeostasis, and weight non-saturation checks pass. Exact dependencies are locked in `uv.lock`, Python is pinned by `.python-version`, and execution uses the repo-local `.venv`.
+The Experiment 2 simulator completes and health-checks all A/B/C/D × five-seed networks before analysis code is loaded. Exact dependencies are locked in `uv.lock`; `.python-version` pins Python and `.venv` is repo-local.
 
-## Protocol
+## Repository map
 
-- Four colors × four shapes rendered into raw RGB pixels; diagonal conjunctions are withheld during unsupervised exposure.
-- Matched random, exposure-without-plasticity, and STDP+homeostasis conditions.
-- All synaptic and intrinsic adaptation frozen before evaluation.
-- Two-shape-vs-two-shape color transfer and two-color-vs-two-color shape transfer, with every class present and empirical permutation nulls.
-- Separate held-out conjunction probes, full-space additive recombination tests, weighted community detection, variance-based community semantics, and conditional physical lesions with matched random lesions.
-- Fixed seeds and configuration in `configs/experiment.json`; boundary collapse aborts the run as pathological. Baselines share initial weights and matched stimulus/noise streams within each seed.
+- `src/compositional_snn/model.py`, `run.py`, `validation.py` — Experiment 1
+- `src/compositional_snn/experiment2_model.py` — factorial Brian2 mechanisms
+- `src/compositional_snn/experiment2_run.py` — gated simulation, artifacts and paired statistics
+- `src/compositional_snn/experiment2_analysis.py` — additive models, variance/subspaces, directed structural and functional graph nulls
+- `src/compositional_snn/world.py` — shared raw-pixel compositional world
+- `tests/` — neural mechanism and synthetic-analysis tests
 
-Results, learned weights, responses, checkpoint weights, firing-rate distributions, figures, and the interpretation report are stored under `results/` and `REPORT.md`.
+Every experiment directory contains frozen responses, learned/checkpoint weights, activity and health statistics, seed metrics, summaries and figures.

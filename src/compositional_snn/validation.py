@@ -30,7 +30,7 @@ def stdp_check():
 def ordinary_run_check():
     from .model import BrianSNN
     from .run import train
-    cfg=json.loads(Path('configs/experiment.json').read_text()); cfg.update(n_exc=48,n_inh=12,train_presentations=48)
+    cfg=json.loads(Path('configs/experiment1.json').read_text()); cfg.update(n_exc=48,n_inh=12,train_presentations=48)
     net=BrianSNN(cfg,991,plastic=True); checkpoints,rates,pathological=train(net,cfg,np.random.default_rng(991),True)
     threshold_mean=float(np.mean(net.E.theta/mV))
     passed=(not pathological and np.all(np.isfinite(rates)) and rates.mean()>0 and rates.max()<300

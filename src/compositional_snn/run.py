@@ -108,7 +108,7 @@ def plot_summary(records,out):
     fig.tight_layout(); fig.savefig(out/'figures'/'summary.png',dpi=180); plt.close(fig)
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('--config',default='configs/experiment.json'); p.add_argument('--out',default='results'); p.add_argument('--skip-gates',action='store_true'); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('--config',default='configs/experiment1.json'); p.add_argument('--out',default='results/experiment1'); p.add_argument('--skip-gates',action='store_true'); a=p.parse_args()
     cfg=json.loads(Path(a.config).read_text()); out=Path(a.out); (out/'raw').mkdir(parents=True,exist_ok=True); (out/'figures').mkdir(exist_ok=True)
     if not a.skip_gates:
         import pytest; code=pytest.main(['-q','tests/test_mechanisms.py']);

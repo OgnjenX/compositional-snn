@@ -13,6 +13,7 @@ test = ["pytest>=8"]
 
 [project.scripts]
 compositional-snn = "compositional_snn.run:main"
+compositional-snn-exp2 = "compositional_snn.experiment2_run:main"
 
 [build-system]
 requires = ["setuptools>=68"]
