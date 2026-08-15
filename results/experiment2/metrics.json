@@ -867,9 +867,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.1882551259075879,
-      "null_mean": 0.2065294080781114,
-      "null95": 0.21689706122098004,
+      "modularity": 0.18825512590758786,
+      "null_mean": 0.20652940807811135,
+      "null95": 0.21689706122098007,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -1075,9 +1075,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 6,
-      "modularity": 0.33972116986027606,
+      "modularity": 0.3397211698602759,
       "null_mean": 0.43495332509860923,
-      "null95": 0.46473642452443464,
+      "null95": 0.46473642452443453,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -1271,17 +1271,17 @@
       ]
     },
     "mean_test_rate_hz": 8.141072591145832,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5828279452058964,
     "selectivity_shape_fraction": 0.2549060257657353,
     "color_dominated_fraction": 0.8125,
     "shape_dominated_fraction": 0.171875,
     "subspace_overlap": 0.3180978770663106,
-    "structural_modularity": 0.1882551259075879,
-    "functional_modularity": 0.33972116986027606
+    "structural_modularity": 0.18825512590758786,
+    "functional_modularity": 0.3397211698602759,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "A_baseline",
@@ -2151,7 +2151,7 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.19688435977557517,
+      "modularity": 0.19688435977557525,
       "null_mean": 0.21262109226217216,
       "null95": 0.22243027246974492,
       "empirical_p": 1.0,
@@ -2359,9 +2359,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 8,
-      "modularity": 0.29393431911786133,
+      "modularity": 0.29393431911786194,
       "null_mean": 0.4412932616130652,
-      "null95": 0.4714605005073088,
+      "null95": 0.47146050050730864,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -2575,17 +2575,17 @@
       ]
     },
     "mean_test_rate_hz": 7.674662272135417,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5686766628444562,
     "selectivity_shape_fraction": 0.27018677193605367,
     "color_dominated_fraction": 0.7578125,
     "shape_dominated_fraction": 0.2109375,
     "subspace_overlap": 0.32417553349980754,
-    "structural_modularity": 0.19688435977557517,
-    "functional_modularity": 0.29393431911786133
+    "structural_modularity": 0.19688435977557525,
+    "functional_modularity": 0.29393431911786194,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "A_baseline",
@@ -3455,9 +3455,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 6,
-      "modularity": 0.18833396553133372,
+      "modularity": 0.1883339655313337,
       "null_mean": 0.21140920517053974,
-      "null95": 0.22199685470821345,
+      "null95": 0.2219968547082134,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -3653,7 +3653,7 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 7,
-      "modularity": 0.2592003545003283,
+      "modularity": 0.25920035450032824,
       "null_mean": 0.43951114008894626,
       "null95": 0.4749059716046618,
       "empirical_p": 1.0,
@@ -3859,17 +3859,17 @@
       ]
     },
     "mean_test_rate_hz": 8.249409993489582,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.583616101479252,
     "selectivity_shape_fraction": 0.25576536905054054,
     "color_dominated_fraction": 0.8125,
     "shape_dominated_fraction": 0.1640625,
     "subspace_overlap": 0.3135001276657607,
-    "structural_modularity": 0.18833396553133372,
-    "functional_modularity": 0.2592003545003283
+    "structural_modularity": 0.1883339655313337,
+    "functional_modularity": 0.25920035450032824,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "A_baseline",
@@ -4739,9 +4739,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 6,
-      "modularity": 0.19220021516814512,
-      "null_mean": 0.20904021344277712,
-      "null95": 0.21810099658799792,
+      "modularity": 0.19220021516814503,
+      "null_mean": 0.2090402134427771,
+      "null95": 0.21810099658799786,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -4939,7 +4939,7 @@
       "n_communities": 13,
       "modularity": 0.2549059514437518,
       "null_mean": 0.44225363047867483,
-      "null95": 0.4701154491981968,
+      "null95": 0.47011544919819653,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -5203,17 +5203,17 @@
       ]
     },
     "mean_test_rate_hz": 7.90557861328125,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5706602330325989,
     "selectivity_shape_fraction": 0.2569220708600898,
     "color_dominated_fraction": 0.765625,
     "shape_dominated_fraction": 0.203125,
     "subspace_overlap": 0.3069584922895992,
-    "structural_modularity": 0.19220021516814512,
-    "functional_modularity": 0.2549059514437518
+    "structural_modularity": 0.19220021516814503,
+    "functional_modularity": 0.2549059514437518,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "A_baseline",
@@ -6083,9 +6083,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.19546380687846276,
-      "null_mean": 0.21053395619927467,
-      "null95": 0.2186178097496476,
+      "modularity": 0.19546380687846274,
+      "null_mean": 0.21053395619927465,
+      "null95": 0.21861780974964756,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -6291,9 +6291,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 15,
-      "modularity": 0.27782298795210814,
+      "modularity": 0.2778229879521084,
       "null_mean": 0.43359070235641717,
-      "null95": 0.4619042727477577,
+      "null95": 0.46190427274775747,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -6577,17 +6577,17 @@
       ]
     },
     "mean_test_rate_hz": 8.275349934895832,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5955189383485999,
     "selectivity_shape_fraction": 0.2368577025914172,
     "color_dominated_fraction": 0.859375,
     "shape_dominated_fraction": 0.1015625,
     "subspace_overlap": 0.3193978849368918,
-    "structural_modularity": 0.19546380687846276,
-    "functional_modularity": 0.27782298795210814
+    "structural_modularity": 0.19546380687846274,
+    "functional_modularity": 0.2778229879521084,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "B_competition",
@@ -7457,9 +7457,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.19373515705348346,
-      "null_mean": 0.20513690695227882,
-      "null95": 0.21511350684895358,
+      "modularity": 0.1937351570534834,
+      "null_mean": 0.2051369069522788,
+      "null95": 0.21511350684895353,
       "empirical_p": 0.9900990099009901,
       "communities": [
         {
@@ -7665,9 +7665,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 7,
-      "modularity": 0.30616464808124805,
+      "modularity": 0.306164648081248,
       "null_mean": 0.45564488200232944,
-      "null95": 0.49098621647872154,
+      "null95": 0.4909862164787217,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -7871,17 +7871,17 @@
       ]
     },
     "mean_test_rate_hz": 6.394449869791667,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5775621012894814,
     "selectivity_shape_fraction": 0.23443776117726767,
     "color_dominated_fraction": 0.8515625,
     "shape_dominated_fraction": 0.1171875,
     "subspace_overlap": 0.3103062403892972,
-    "structural_modularity": 0.19373515705348346,
-    "functional_modularity": 0.30616464808124805
+    "structural_modularity": 0.1937351570534834,
+    "functional_modularity": 0.306164648081248,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "B_competition",
@@ -8751,9 +8751,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.1959734073856238,
-      "null_mean": 0.2100747043309189,
-      "null95": 0.22041083823528512,
+      "modularity": 0.19597340738562372,
+      "null_mean": 0.21007470433091885,
+      "null95": 0.22041083823528515,
       "empirical_p": 0.9801980198019802,
       "communities": [
         {
@@ -8959,9 +8959,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 8,
-      "modularity": 0.37335459247741126,
-      "null_mean": 0.4766730280911136,
-      "null95": 0.5187153029303889,
+      "modularity": 0.3733545924774109,
+      "null_mean": 0.4766730280911138,
+      "null95": 0.5187153029303885,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -9175,17 +9175,17 @@
       ]
     },
     "mean_test_rate_hz": 5.952962239583333,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5600501757822389,
     "selectivity_shape_fraction": 0.24358167608029582,
     "color_dominated_fraction": 0.75,
     "shape_dominated_fraction": 0.171875,
     "subspace_overlap": 0.3373562968210509,
-    "structural_modularity": 0.1959734073856238,
-    "functional_modularity": 0.37335459247741126
+    "structural_modularity": 0.19597340738562372,
+    "functional_modularity": 0.3733545924774109,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "B_competition",
@@ -10055,9 +10055,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 8,
-      "modularity": 0.18229301536583453,
+      "modularity": 0.18229301536583448,
       "null_mean": 0.20672640676165155,
-      "null95": 0.2161007852329904,
+      "null95": 0.21610078523299042,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -10273,9 +10273,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 6,
-      "modularity": 0.26678051753059273,
+      "modularity": 0.2667805175305928,
       "null_mean": 0.46315003060421817,
-      "null95": 0.49333041639572534,
+      "null95": 0.4933304163957252,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -10469,17 +10469,17 @@
       ]
     },
     "mean_test_rate_hz": 6.5093994140625,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5855297810390578,
     "selectivity_shape_fraction": 0.23254907433117816,
     "color_dominated_fraction": 0.8046875,
     "shape_dominated_fraction": 0.1640625,
     "subspace_overlap": 0.3194194614399269,
-    "structural_modularity": 0.18229301536583453,
-    "functional_modularity": 0.26678051753059273
+    "structural_modularity": 0.18229301536583448,
+    "functional_modularity": 0.2667805175305928,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "B_competition",
@@ -11349,8 +11349,8 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 6,
-      "modularity": 0.19382243926400616,
-      "null_mean": 0.20425839950681188,
+      "modularity": 0.1938224392640062,
+      "null_mean": 0.2042583995068119,
       "null95": 0.21525440855228134,
       "empirical_p": 0.9306930693069307,
       "communities": [
@@ -11547,9 +11547,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 13,
-      "modularity": 0.21869165926657153,
+      "modularity": 0.2186916592665712,
       "null_mean": 0.4639269854514425,
-      "null95": 0.4933878215874093,
+      "null95": 0.49338782158740924,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -11813,17 +11813,17 @@
       ]
     },
     "mean_test_rate_hz": 6.12335205078125,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5754325255351039,
     "selectivity_shape_fraction": 0.2232111927430702,
     "color_dominated_fraction": 0.7890625,
     "shape_dominated_fraction": 0.1484375,
     "subspace_overlap": 0.3161999329837912,
-    "structural_modularity": 0.19382243926400616,
-    "functional_modularity": 0.21869165926657153
+    "structural_modularity": 0.1938224392640062,
+    "functional_modularity": 0.2186916592665712,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "B_competition",
@@ -12693,9 +12693,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.18832343123305395,
+      "modularity": 0.188323431233054,
       "null_mean": 0.20809261396730225,
-      "null95": 0.21661175880000372,
+      "null95": 0.2166117588000037,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -12901,9 +12901,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 9,
-      "modularity": 0.2729368614291152,
+      "modularity": 0.2729368614291149,
       "null_mean": 0.4492978462268357,
-      "null95": 0.4779765903539831,
+      "null95": 0.4779765903539832,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -13127,17 +13127,17 @@
       ]
     },
     "mean_test_rate_hz": 6.49566650390625,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5957864425047636,
     "selectivity_shape_fraction": 0.21234005503527825,
     "color_dominated_fraction": 0.875,
     "shape_dominated_fraction": 0.0703125,
     "subspace_overlap": 0.31661118690139806,
-    "structural_modularity": 0.18832343123305395,
-    "functional_modularity": 0.2729368614291152
+    "structural_modularity": 0.188323431233054,
+    "functional_modularity": 0.2729368614291149,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "C_inhibitory",
@@ -14009,7 +14009,7 @@
       "n_communities": 6,
       "modularity": 0.1867832154882769,
       "null_mean": 0.20774498636175828,
-      "null95": 0.21655401531744867,
+      "null95": 0.2165540153174486,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -14205,9 +14205,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 6,
-      "modularity": 0.30966334818982383,
+      "modularity": 0.3096633481898232,
       "null_mean": 0.4366486222054495,
-      "null95": 0.467048036137044,
+      "null95": 0.4670480361370438,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -14401,17 +14401,17 @@
       ]
     },
     "mean_test_rate_hz": 8.135986328125,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5859573253667026,
     "selectivity_shape_fraction": 0.2534370546240666,
     "color_dominated_fraction": 0.8359375,
     "shape_dominated_fraction": 0.1484375,
     "subspace_overlap": 0.3149414752535838,
     "structural_modularity": 0.1867832154882769,
-    "functional_modularity": 0.30966334818982383
+    "functional_modularity": 0.3096633481898232,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "C_inhibitory",
@@ -15281,9 +15281,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.18996708425115033,
+      "modularity": 0.18996708425115022,
       "null_mean": 0.21127472037549666,
-      "null95": 0.22254082431371464,
+      "null95": 0.22254082431371455,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -15489,9 +15489,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 10,
-      "modularity": 0.30721838497299836,
+      "modularity": 0.3072183849729984,
       "null_mean": 0.4439701475557222,
-      "null95": 0.47528808222583846,
+      "null95": 0.4752880822258387,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -15725,17 +15725,17 @@
       ]
     },
     "mean_test_rate_hz": 7.660420735677083,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5672792348791702,
     "selectivity_shape_fraction": 0.2706255714107142,
     "color_dominated_fraction": 0.75,
     "shape_dominated_fraction": 0.2109375,
     "subspace_overlap": 0.3261179081068582,
-    "structural_modularity": 0.18996708425115033,
-    "functional_modularity": 0.30721838497299836
+    "structural_modularity": 0.18996708425115022,
+    "functional_modularity": 0.3072183849729984,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "C_inhibitory",
@@ -16605,9 +16605,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 6,
-      "modularity": 0.20035431197984405,
+      "modularity": 0.2003543119798441,
       "null_mean": 0.21242783281262434,
-      "null95": 0.21968609258694058,
+      "null95": 0.21968609258694063,
       "empirical_p": 0.9900990099009901,
       "communities": [
         {
@@ -16803,9 +16803,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 8,
-      "modularity": 0.25658031945021137,
-      "null_mean": 0.44353177989459414,
-      "null95": 0.4761186351370424,
+      "modularity": 0.2565803194502112,
+      "null_mean": 0.4435317798945942,
+      "null95": 0.47611863513704245,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -17019,17 +17019,17 @@
       ]
     },
     "mean_test_rate_hz": 8.155314127604166,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5834731886331406,
     "selectivity_shape_fraction": 0.2544231903214159,
     "color_dominated_fraction": 0.828125,
     "shape_dominated_fraction": 0.140625,
     "subspace_overlap": 0.31438537355458024,
-    "structural_modularity": 0.20035431197984405,
-    "functional_modularity": 0.25658031945021137
+    "structural_modularity": 0.2003543119798441,
+    "functional_modularity": 0.2565803194502112,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "C_inhibitory",
@@ -17901,7 +17901,7 @@
       "n_communities": 6,
       "modularity": 0.19546242872204694,
       "null_mean": 0.20965181448473513,
-      "null95": 0.21906803503308264,
+      "null95": 0.21906803503308267,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -18097,9 +18097,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 13,
-      "modularity": 0.24816181366224926,
-      "null_mean": 0.446072712278336,
-      "null95": 0.4745519309200427,
+      "modularity": 0.2481618136622496,
+      "null_mean": 0.44607271227833595,
+      "null95": 0.47455193092004283,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -18363,17 +18363,17 @@
       ]
     },
     "mean_test_rate_hz": 7.933553059895833,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5693793472993394,
     "selectivity_shape_fraction": 0.2599448612691847,
     "color_dominated_fraction": 0.765625,
     "shape_dominated_fraction": 0.203125,
     "subspace_overlap": 0.30603667928789324,
     "structural_modularity": 0.19546242872204694,
-    "functional_modularity": 0.24816181366224926
+    "functional_modularity": 0.2481618136622496,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "C_inhibitory",
@@ -19243,9 +19243,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.1924382323136451,
+      "modularity": 0.19243823231364507,
       "null_mean": 0.2103907646027903,
-      "null95": 0.21819314640613635,
+      "null95": 0.21819314640613624,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -19451,9 +19451,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 14,
-      "modularity": 0.2956967428098799,
+      "modularity": 0.29569674280988045,
       "null_mean": 0.43597073296402405,
-      "null95": 0.45931458481367765,
+      "null95": 0.4593145848136775,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -19727,17 +19727,17 @@
       ]
     },
     "mean_test_rate_hz": 8.296712239583332,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5959567307165777,
     "selectivity_shape_fraction": 0.2388565562326494,
     "color_dominated_fraction": 0.875,
     "shape_dominated_fraction": 0.1015625,
     "subspace_overlap": 0.32265613073942967,
-    "structural_modularity": 0.1924382323136451,
-    "functional_modularity": 0.2956967428098799
+    "structural_modularity": 0.19243823231364507,
+    "functional_modularity": 0.29569674280988045,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "D_combined",
@@ -20608,8 +20608,8 @@
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 6,
       "modularity": 0.19300248618999588,
-      "null_mean": 0.20514116478482794,
-      "null95": 0.2130110241683643,
+      "null_mean": 0.20514116478482797,
+      "null95": 0.21301102416836437,
       "empirical_p": 0.9900990099009901,
       "communities": [
         {
@@ -20805,9 +20805,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 5,
-      "modularity": 0.30498396758322166,
+      "modularity": 0.30498396758322155,
       "null_mean": 0.4562981693832502,
-      "null95": 0.4847211129593716,
+      "null95": 0.4847211129593715,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -20991,17 +20991,17 @@
       ]
     },
     "mean_test_rate_hz": 6.388346354166667,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5784603163940151,
     "selectivity_shape_fraction": 0.23413648641746337,
     "color_dominated_fraction": 0.859375,
     "shape_dominated_fraction": 0.109375,
     "subspace_overlap": 0.30929807309544605,
     "structural_modularity": 0.19300248618999588,
-    "functional_modularity": 0.30498396758322166
+    "functional_modularity": 0.30498396758322155,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "D_combined",
@@ -21873,7 +21873,7 @@
       "n_communities": 7,
       "modularity": 0.2009459332832341,
       "null_mean": 0.20920251374244966,
-      "null95": 0.21770073776516993,
+      "null95": 0.21770073776516988,
       "empirical_p": 0.900990099009901,
       "communities": [
         {
@@ -22079,9 +22079,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 10,
-      "modularity": 0.37193096482626214,
+      "modularity": 0.3719309648262619,
       "null_mean": 0.4744620750763701,
-      "null95": 0.5071074833473012,
+      "null95": 0.5071074833473009,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -22315,17 +22315,17 @@
       ]
     },
     "mean_test_rate_hz": 5.918375651041666,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5608350345114369,
     "selectivity_shape_fraction": 0.2413104912496059,
     "color_dominated_fraction": 0.7578125,
     "shape_dominated_fraction": 0.1640625,
     "subspace_overlap": 0.33942606530705044,
     "structural_modularity": 0.2009459332832341,
-    "functional_modularity": 0.37193096482626214
+    "functional_modularity": 0.3719309648262619,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "D_combined",
@@ -23195,9 +23195,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 8,
-      "modularity": 0.1859553318794439,
+      "modularity": 0.18595533187944394,
       "null_mean": 0.2080992822888762,
-      "null95": 0.2162916398818746,
+      "null95": 0.21629163988187464,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -23413,7 +23413,7 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 10,
-      "modularity": 0.22455604731381743,
+      "modularity": 0.2245560473138175,
       "null_mean": 0.45718387694124124,
       "null95": 0.4903368031924142,
       "empirical_p": 1.0,
@@ -23649,17 +23649,17 @@
       ]
     },
     "mean_test_rate_hz": 6.497701009114583,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5862349705979011,
     "selectivity_shape_fraction": 0.22907260497680376,
     "color_dominated_fraction": 0.8203125,
     "shape_dominated_fraction": 0.1484375,
     "subspace_overlap": 0.32183984819967976,
-    "structural_modularity": 0.1859553318794439,
-    "functional_modularity": 0.22455604731381743
+    "structural_modularity": 0.18595533187944394,
+    "functional_modularity": 0.2245560473138175,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "D_combined",
@@ -24529,9 +24529,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 5,
-      "modularity": 0.1910813398876398,
-      "null_mean": 0.20437473523007188,
-      "null95": 0.2153669110007326,
+      "modularity": 0.19108133988763987,
+      "null_mean": 0.20437473523007185,
+      "null95": 0.21536691100073255,
       "empirical_p": 0.9900990099009901,
       "communities": [
         {
@@ -24717,9 +24717,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 14,
-      "modularity": 0.2315241929055086,
+      "modularity": 0.23152419290550852,
       "null_mean": 0.46104993346568646,
-      "null95": 0.49446429668013553,
+      "null95": 0.4944642966801356,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -24993,17 +24993,17 @@
       ]
     },
     "mean_test_rate_hz": 6.134033203125,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5695287370214169,
     "selectivity_shape_fraction": 0.22791957815190111,
     "color_dominated_fraction": 0.765625,
     "shape_dominated_fraction": 0.15625,
     "subspace_overlap": 0.31523468582942227,
-    "structural_modularity": 0.1910813398876398,
-    "functional_modularity": 0.2315241929055086
+    "structural_modularity": 0.19108133988763987,
+    "functional_modularity": 0.23152419290550852,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   },
   {
     "condition": "D_combined",
@@ -25873,9 +25873,9 @@
     "structural": {
       "symmetrization": "(W + W.T) / 2 after directed degree/strength-preserving null generation",
       "n_communities": 7,
-      "modularity": 0.19034804826866314,
+      "modularity": 0.19034804826866322,
       "null_mean": 0.20711960056025464,
-      "null95": 0.21503659435425757,
+      "null95": 0.21503659435425762,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -26081,9 +26081,9 @@
     "functional": {
       "construction": "positive response correlations at the within-network 85th percentile",
       "n_communities": 14,
-      "modularity": 0.2735658000943246,
+      "modularity": 0.2735658000943243,
       "null_mean": 0.4471413690788289,
-      "null95": 0.47897784466276483,
+      "null95": 0.4789778446627649,
       "empirical_p": 1.0,
       "communities": [
         {
@@ -26357,16 +26357,16 @@
       ]
     },
     "mean_test_rate_hz": 6.473286946614583,
-    "lesions": {
-      "status": "not_justified",
-      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
-    },
     "selectivity_color_fraction": 0.5926575577871322,
     "selectivity_shape_fraction": 0.2144614713156866,
     "color_dominated_fraction": 0.8671875,
     "shape_dominated_fraction": 0.078125,
     "subspace_overlap": 0.31762063402408436,
-    "structural_modularity": 0.19034804826866314,
-    "functional_modularity": 0.2735658000943246
+    "structural_modularity": 0.19034804826866322,
+    "functional_modularity": 0.2735658000943243,
+    "lesions": {
+      "status": "not_justified",
+      "reason": "No added-mechanism condition produced reliable shape transfer or a structural/functional factor assembly above its null; the color-dominant units were already present in paired baseline networks."
+    }
   }
 ]
